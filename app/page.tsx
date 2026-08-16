@@ -1,6 +1,6 @@
 "use client";
 
-import { FormEvent, useMemo, useState } from "react";
+import { FormEvent, useEffect, useMemo, useState } from "react";
 import resourceData from "@/data/resources.json";
 
 type Resource = (typeof resourceData)[number];
@@ -32,24 +32,31 @@ function scoreResource(resource: Resource, term: string) {
 export default function Home() {
   const [query, setQuery] = useState("");
   const [activeQuery, setActiveQuery] = useState("");
-  const [notice, setNotice] = useState<"signin" | "submit" | null>(null);
+  const [resources, setResources] = useState<Resource[]>(resourceData);
+
+  useEffect(() => {
+    fetch("/api/resources")
+      .then((response) => response.ok ? response.json() : Promise.reject())
+      .then((data: { resources?: Resource[] }) => data.resources?.length && setResources(data.resources))
+      .catch(() => undefined);
+  }, []);
 
   const categories = useMemo(() => {
     const counts = new Map<string, number>();
-    resourceData.forEach((resource) => resource.categories.forEach((category) => counts.set(category, (counts.get(category) || 0) + 1)));
+    resources.forEach((resource) => resource.categories.forEach((category) => counts.set(category, (counts.get(category) || 0) + 1)));
     return [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([name, count], index) => ({ name, count, icon: categoryIcons[index] }));
-  }, []);
+  }, [resources]);
 
   const matches = useMemo(() => {
     const term = activeQuery.trim().toLowerCase();
-    if (!term) return resourceData.slice(0, 6);
-    return resourceData
+    if (!term) return resources.slice(0, 6);
+    return resources
       .map((resource) => ({ resource, score: scoreResource(resource, term) }))
       .filter(({ score }) => score > 0)
       .sort((a, b) => b.score - a.score || a.resource.name.localeCompare(b.resource.name))
       .slice(0, 10)
       .map(({ resource }) => resource);
-  }, [activeQuery]);
+  }, [activeQuery, resources]);
 
   function runSearch(value: string) {
     setQuery(value);
@@ -67,7 +74,7 @@ export default function Home() {
       <header className="site-header">
         <a className="brand" href="#top" aria-label="ProToolsDirectory home"><span className="brand-mark" aria-hidden="true"><i /></span><span>ProToolsDirectory</span></a>
         <nav aria-label="Main navigation"><a href="#discover">Discover</a><a href="#categories">Categories</a><a href="#guides">Guides</a><a href="/prompts">Prompts</a></nav>
-        <div className="header-actions"><button className="text-button" onClick={() => setNotice("signin")}>Sign in</button><a className="outline-button" href="/submit">Submit a tool</a></div>
+        <div className="header-actions"><a className="text-button" href="/admin">Admin sign in</a><a className="outline-button" href="/submit">Submit a tool</a></div>
       </header>
 
       <section className="hero" id="top">
@@ -112,7 +119,6 @@ export default function Home() {
 
       <footer><a className="brand" href="#top"><span className="brand-mark small" aria-hidden="true"><i /></span><span>ProToolsDirectory</span></a><p>Useful tools, chosen for real work.</p><span>© 2026 ProToolsDirectory</span></footer>
 
-      {notice && <div className="modal-backdrop" role="presentation" onMouseDown={() => setNotice(null)}><section className="notice-modal" role="dialog" aria-modal="true" aria-labelledby="notice-title" onMouseDown={(event) => event.stopPropagation()}><button className="modal-close" aria-label="Close" onClick={() => setNotice(null)}>×</button><p className="eyebrow">Launching soon</p><h2 id="notice-title">Owner access is on the way.</h2><p>Sign-in will open when owner profiles and submission reviews are ready.</p><button className="modal-action" onClick={() => setNotice(null)}>Got it</button></section></div>}
     </main>
   );
 }

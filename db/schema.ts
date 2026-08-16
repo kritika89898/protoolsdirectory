@@ -59,4 +59,5 @@ export const submissions = sqliteTable("submissions", {
   status: text("status", { enum: ["pending", "approved", "rejected"] }).notNull().default("pending"),
   createdAt: text("created_at").notNull().default(sql`CURRENT_TIMESTAMP`),
   reviewedAt: text("reviewed_at"),
+  reviewedByEmail: text("reviewed_by_email"),
 }, (table) => [index("idx_submissions_status_created_at").on(table.status, table.createdAt)]);

@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import resourceData from "@/data/resources.json";
+import { getCatalogResourceBySlug } from "@/db/catalog";
 
 type PageProps = { params: Promise<{ slug: string }> };
 
-function findResource(slug: string) {
-  return resourceData.find((resource) => resource.slug === slug);
+async function findResource(slug: string) {
+  const staticResource = resourceData.find((resource) => resource.slug === slug);
+  if (staticResource) return staticResource;
+  try { return await getCatalogResourceBySlug(slug); } catch { return undefined; }
 }
 
 function requirement(value: boolean | null, yes: string, no: string) {
@@ -15,7 +18,7 @@ function requirement(value: boolean | null, yes: string, no: string) {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
-  const resource = findResource(slug);
+  const resource = await findResource(slug);
   if (!resource) return { title: "Tool not found — ProToolsDirectory" };
   const title = `${resource.name} — ${resource.primaryTask}`;
   const description = resource.summary;
@@ -29,7 +32,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function ToolPage({ params }: PageProps) {
   const { slug } = await params;
-  const resource = findResource(slug);
+  const resource = await findResource(slug);
   if (!resource) notFound();
 
   const type = resource.isAi ? "AI tool" : resource.type === "interactive" ? "Interactive website" : resource.type === "developer_resource" ? "Developer resource" : resource.type === "reference_site" ? "Reference website" : "Web utility";
