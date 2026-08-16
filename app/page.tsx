@@ -67,7 +67,7 @@ export default function Home() {
       <header className="site-header">
         <a className="brand" href="#top" aria-label="ProToolsDirectory home"><span className="brand-mark" aria-hidden="true"><i /></span><span>ProToolsDirectory</span></a>
         <nav aria-label="Main navigation"><a href="#discover">Discover</a><a href="#categories">Categories</a><a href="#guides">Guides</a><a href="/prompts">Prompts</a></nav>
-        <div className="header-actions"><button className="text-button" onClick={() => setNotice("signin")}>Sign in</button><button className="outline-button" onClick={() => setNotice("submit")}>Submit a tool</button></div>
+        <div className="header-actions"><button className="text-button" onClick={() => setNotice("signin")}>Sign in</button><a className="outline-button" href="/submit">Submit a tool</a></div>
       </header>
 
       <section className="hero" id="top">
@@ -89,7 +89,7 @@ export default function Home() {
         <div className="resource-list">
           {matches.length > 0 ? matches.map((resource) => {
             const type = labelType(resource);
-            return <a className="resource-row" href={resource.url} target="_blank" rel="noreferrer" key={resource.id}>
+            return <a className="resource-row" href={`/tools/${resource.slug}`} key={resource.id}>
               <span className="resource-icon" aria-hidden="true">{resource.name.slice(0, 2)}</span>
               <span className="resource-copy"><strong>{resource.name}</strong><small>{resource.primaryTask}</small></span>
               <span className={`type-badge ${type.toLowerCase()}`}>{type}</span>
@@ -112,7 +112,7 @@ export default function Home() {
 
       <footer><a className="brand" href="#top"><span className="brand-mark small" aria-hidden="true"><i /></span><span>ProToolsDirectory</span></a><p>Useful tools, chosen for real work.</p><span>© 2026 ProToolsDirectory</span></footer>
 
-      {notice && <div className="modal-backdrop" role="presentation" onMouseDown={() => setNotice(null)}><section className="notice-modal" role="dialog" aria-modal="true" aria-labelledby="notice-title" onMouseDown={(event) => event.stopPropagation()}><button className="modal-close" aria-label="Close" onClick={() => setNotice(null)}>×</button><p className="eyebrow">Launching soon</p><h2 id="notice-title">{notice === "submit" ? "Verified submissions are next." : "Owner access is on the way."}</h2><p>{notice === "submit" ? "We’re preparing a review flow for tool owners and authorized contributors." : "Sign-in will open when owner profiles and submission reviews are ready."}</p><button className="modal-action" onClick={() => setNotice(null)}>Got it</button></section></div>}
+      {notice && <div className="modal-backdrop" role="presentation" onMouseDown={() => setNotice(null)}><section className="notice-modal" role="dialog" aria-modal="true" aria-labelledby="notice-title" onMouseDown={(event) => event.stopPropagation()}><button className="modal-close" aria-label="Close" onClick={() => setNotice(null)}>×</button><p className="eyebrow">Launching soon</p><h2 id="notice-title">Owner access is on the way.</h2><p>Sign-in will open when owner profiles and submission reviews are ready.</p><button className="modal-action" onClick={() => setNotice(null)}>Got it</button></section></div>}
     </main>
   );
 }
