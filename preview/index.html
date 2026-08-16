@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ProToolsDirectory</title>
+  <style>
+    :root{--bg:#050708;--panel:#0a0e10;--text:#f5f7f5;--muted:#98a2a4;--line:#2a3435;--green:#b7ff39;--cyan:#36d9e6}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    button,input{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 38%,rgba(23,159,170,.12),transparent 28%),linear-gradient(rgba(255,255,255,.017) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.017) 1px,transparent 1px);background-size:auto,72px 72px,72px 72px}
+    header{height:84px;padding:0 4vw;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:34px;border-bottom:1px solid rgba(255,255,255,.09);position:relative;z-index:2;background:rgba(5,7,8,.9)}
+    .brand{display:flex;align-items:center;gap:13px;font-size:22px;font-weight:600;letter-spacing:-.04em}.mark{width:30px;height:30px;border:1px solid var(--green);border-radius:50%;position:relative}.mark:before,.mark:after{content:"";position:absolute;background:var(--green)}.mark:before{width:40px;height:1px;left:-6px;top:14px}.mark:after{height:40px;width:1px;top:-6px;left:14px}
+    nav{display:flex;gap:48px;color:#d8dddd;font-size:15px}nav a:hover{color:var(--green)}.actions{display:flex;justify-content:flex-end;align-items:center;gap:24px}.plain,.outline{border:0;background:transparent;color:inherit;cursor:pointer}.outline{border:1px solid var(--green);color:var(--green);padding:12px 20px;border-radius:5px}
+    .hero{min-height:475px;padding:70px 22px 40px;display:flex;align-items:center;flex-direction:column;position:relative}.eyebrow{margin:0 0 22px;color:var(--green);font-family:ui-monospace,monospace;font-size:13px;letter-spacing:.22em;text-transform:uppercase}.hero h1{margin:0;max-width:1080px;text-align:center;font-size:clamp(48px,5.2vw,78px);line-height:1.02;letter-spacing:-.055em;font-weight:470}.hero-copy{max-width:690px;margin:20px auto 31px;text-align:center;color:var(--muted);font-size:17px;line-height:1.6}
+    .search{width:min(805px,100%);min-height:68px;padding:8px 9px 8px 22px;border:1px solid #667172;background:rgba(10,14,16,.94);border-radius:7px;display:flex;align-items:center;gap:18px;box-shadow:0 18px 80px rgba(18,219,232,.08)}.search:focus-within{border-color:var(--cyan)}.cmd{font-family:ui-monospace,monospace;font-size:19px}.search input{min-width:0;flex:1;border:0;outline:0;background:transparent;color:#fff;font-size:17px}.search button{border:0;border-radius:4px;background:var(--green);color:#071005;padding:14px 28px;font-weight:650;cursor:pointer}.examples{display:flex;margin-top:18px}.examples button{padding:10px 29px;border:0;border-right:1px solid #4b5556;background:transparent;color:var(--green);cursor:pointer}.examples button:last-child{border-right:0}
+    .panel{width:min(1180px,calc(100% - 48px));margin:0 auto;border:1px solid var(--line);border-radius:8px;background:rgba(8,12,13,.94);overflow:hidden;position:relative}.panel-title{padding:20px 28px;border-bottom:1px solid var(--line);font-size:18px}.panel-body{display:grid;grid-template-columns:31% 69%}.task{padding:40px 30px;display:flex;align-items:center;gap:20px;border-right:1px solid var(--line);font-size:19px;line-height:1.45}.task-icon,.tool-icon{width:55px;height:55px;flex:0 0 auto;display:grid;place-items:center;border:1px solid #3a4445;border-radius:7px;background:#0d1214;font-family:ui-monospace,monospace}.tool{min-height:72px;margin:0 25px;display:grid;grid-template-columns:46px 1fr auto 28px 24px;align-items:center;gap:18px;border-bottom:1px solid var(--line)}.tool:last-child{border:0}.tool-icon{width:42px;height:42px;font-size:13px}.tool-copy{display:flex;flex-direction:column;gap:4px}.tool-copy strong{font-size:17px;font-weight:550}.tool-copy small{color:var(--muted)}.badge{min-width:70px;padding:5px 9px;border:1px solid #465051;border-radius:4px;color:#c8cece;font-size:11px;text-align:center}.badge.ai{border-color:#789d25;color:var(--green)}.check{width:21px;height:21px;display:grid;place-items:center;border:1px solid var(--green);border-radius:50%;color:var(--green);font-size:12px}.arrow{font-size:20px}.empty{min-height:216px;display:none;place-items:center;color:var(--muted)}
+    .directory{width:min(1410px,calc(100% - 8vw));margin:68px auto 80px;position:relative}.section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:22px}.section-head h2{margin:0;font-size:36px;letter-spacing:-.045em;font-weight:480}.section-links{display:flex;gap:34px;color:#c2c8c8}.section-links a:hover{color:var(--green)}.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.category{min-height:98px;padding:20px 23px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;border:1px solid var(--line);border-radius:7px;background:rgba(9,13,14,.92);text-align:left;color:inherit;cursor:pointer}.category:hover{border-color:var(--green)}.cat-icon{min-width:42px;color:var(--green);font:30px ui-monospace,monospace}.category span:nth-child(2){display:flex;flex-direction:column;gap:4px}.category strong{font-size:18px;font-weight:550}.category small{color:var(--muted)}
+    .notice{position:fixed;inset:0;z-index:10;display:none;place-items:center;padding:24px;background:rgba(0,0,0,.74);backdrop-filter:blur(8px)}.notice.show{display:grid}.modal{width:min(500px,100%);padding:40px;border:1px solid #485253;border-radius:8px;background:#0b1012;position:relative}.modal h2{font-size:32px;letter-spacing:-.04em}.modal p{color:var(--muted);line-height:1.6}.modal .close{position:absolute;right:15px;top:12px;border:0;background:transparent;color:#fff;font-size:26px;cursor:pointer}.modal .ok{border:0;background:var(--green);color:#071005;padding:12px 22px;border-radius:4px;font-weight:650;cursor:pointer}
+    footer{min-height:120px;padding:30px 4vw;border-top:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:13px;position:relative}
+    @media(max-width:900px){header{grid-template-columns:1fr auto}nav{display:none}.panel-body{grid-template-columns:1fr}.task{border-right:0;border-bottom:1px solid var(--line)}.categories{grid-template-columns:1fr 1fr}}
+    @media(max-width:620px){header{padding:0 18px}.brand{font-size:18px}.plain{display:none}.hero{padding:58px 16px 38px}.hero h1{font-size:44px}.search{flex-wrap:wrap;padding:14px}.cmd{display:none}.search input{width:100%;flex-basis:100%;min-height:42px}.search button{width:100%}.examples{flex-wrap:wrap}.examples button{width:100%;border-right:0;border-bottom:1px solid #343d3e}.panel{width:calc(100% - 28px)}.tool{margin:0 14px;grid-template-columns:42px 1fr 24px;padding:10px 0}.badge{grid-column:2;justify-self:start}.check{grid-row:1;grid-column:3}.arrow{display:none}.directory{width:calc(100% - 28px)}.section-head{align-items:start;flex-direction:column}.section-links{font-size:14px;gap:18px}.categories{grid-template-columns:1fr}footer{align-items:start;flex-direction:column;gap:15px}}
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#"><span class="mark"></span>ProToolsDirectory</a>
+    <nav><a href="#results">Discover</a><a href="#categories">Categories</a><a href="#">Guides</a><a href="#">Prompts</a></nav>
+    <div class="actions"><button class="plain" data-notice="signin">Sign in</button><button class="outline" data-notice="submit">Submit a tool</button></div>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">AI tools + useful websites</p>
+      <h1>Find the right tool for any task</h1>
+      <p class="hero-copy">Describe what you need to do. Get a focused shortlist of verified tools, practical guides, and ready-to-use prompts.</p>
+      <form class="search"><span class="cmd">&gt;_</span><input id="query" aria-label="Describe your task" placeholder="What do you want to accomplish?"/><button>Find tools</button></form>
+      <div class="examples"><button>Create a presentation →</button><button>Research a topic →</button><button>Edit a PDF →</button></div>
+    </section>
+    <section class="panel" id="results">
+      <div class="panel-title">Recommended for your task</div>
+      <div class="panel-body"><div class="task"><span class="task-icon">▤</span><span id="task">Build a presentation from notes</span></div><div id="tools"></div><div class="empty" id="empty">No close match yet. Try a broader task.</div></div>
+    </section>
+    <section class="directory" id="categories">
+      <div class="section-head"><h2>Explore the directory</h2><div class="section-links"><a href="#">Browse guides →</a><a href="#">Explore prompts →</a></div></div>
+      <div class="categories"><button class="category"><span class="cat-icon">✦</span><span><strong>Create</strong><small>Visual, writing & media</small></span><span>→</span></button><button class="category"><span class="cat-icon">□</span><span><strong>Work</strong><small>Files & productivity</small></span><span>→</span></button><button class="category"><span class="cat-icon">◫</span><span><strong>Learn</strong><small>Research & education</small></span><span>→</span></button><button class="category"><span class="cat-icon">&lt;/&gt;</span><span><strong>Build</strong><small>Code & development</small></span><span>→</span></button></div>
+    </section>
+  </main>
+  <footer><span class="brand"><span class="mark"></span>ProToolsDirectory</span><span>Useful tools, chosen for real work.</span><span>© 2026 ProToolsDirectory</span></footer>
+  <div class="notice" id="notice"><div class="modal"><button class="close" aria-label="Close">×</button><p class="eyebrow">Launching soon</p><h2 id="notice-title">Verified submissions are next.</h2><p id="notice-copy">We’re preparing a review flow for tool owners and authorized contributors.</p><button class="ok">Got it</button></div></div>
+  <script>
+    const resources=[
+      {name:'Napkin AI',desc:'Turn ideas into clear visual diagrams',type:'AI',glyph:'N',keys:'presentation diagram visual notes ideas create'},
+      {name:'TinyWow',desc:'Fast tools for files, PDFs, and images',type:'Website',glyph:'T',keys:'pdf file image convert edit work'},
+      {name:'Planet',desc:'Build an interactive virtual world',type:'Interactive',glyph:'P',keys:'planet world game interactive creative'},
+      {name:'Wolfram|Alpha',desc:'Compute answers and explore structured knowledge',type:'Website',glyph:'W',keys:'research math calculate data learn'},
+      {name:'Photopea',desc:'Edit images and design files in your browser',type:'Website',glyph:'Ph',keys:'image photo edit design create'},
+      {name:'Gamma',desc:'Create polished presentations from a prompt',type:'AI',glyph:'G',keys:'presentation slides deck notes work'},
+      {name:'Perplexity',desc:'Research topics with cited web answers',type:'AI',glyph:'Pe',keys:'research answer source topic learn'},
+      {name:'CodePen',desc:'Prototype and share front-end code',type:'Website',glyph:'C',keys:'code website prototype frontend build'}
+    ];
+    const tools=document.getElementById('tools'),empty=document.getElementById('empty'),task=document.getElementById('task'),input=document.getElementById('query');
+    function render(q=''){const term=q.toLowerCase().trim();const items=(term?resources.filter(r=>(r.name+' '+r.desc+' '+r.type+' '+r.keys).toLowerCase().includes(term)):resources.slice(0,3)).slice(0,5);tools.style.display=items.length?'block':'none';empty.style.display=items.length?'none':'grid';tools.innerHTML=items.map(r=>`<div class="tool"><span class="tool-icon">${r.glyph}</span><span class="tool-copy"><strong>${r.name}</strong><small>${r.desc}</small></span><span class="badge ${r.type==='AI'?'ai':''}">${r.type}</span><span class="check">✓</span><span class="arrow">→</span></div>`).join('');}
+    function search(value){input.value=value;task.textContent=value||'Build a presentation from notes';render(value);document.getElementById('results').scrollIntoView({behavior:'smooth',block:'center'});}
+    document.querySelector('.search').addEventListener('submit',e=>{e.preventDefault();search(input.value)});document.querySelectorAll('.examples button').forEach(b=>b.onclick=()=>search(b.textContent.replace(' →','')));document.querySelectorAll('.category').forEach(b=>b.onclick=()=>search(b.querySelector('strong').textContent));render();
+    const notice=document.getElementById('notice');document.querySelectorAll('[data-notice]').forEach(b=>b.onclick=()=>{const submit=b.dataset.notice==='submit';document.getElementById('notice-title').textContent=submit?'Verified submissions are next.':'Owner access is on the way.';document.getElementById('notice-copy').textContent=submit?'We’re preparing a review flow for tool owners and authorized contributors.':'Sign-in will open when owner profiles and submission reviews are ready.';notice.classList.add('show')});document.querySelector('.close').onclick=document.querySelector('.ok').onclick=()=>notice.classList.remove('show');notice.onclick=e=>{if(e.target===notice)notice.classList.remove('show')};
+  </script>
+</body>
+</html>
