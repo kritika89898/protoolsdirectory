@@ -1,0 +1,2819 @@
+[
+  {
+    "id": 1,
+    "slug": "hammyhome",
+    "name": "HammyHome",
+    "url": "https://hammyhome.com/",
+    "domain": "hammyhome.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Raise virtual hamsters online",
+    "summary": "A browser-based interactive that helps you raise your hamster online.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities",
+      "Design and Creative"
+    ],
+    "tasks": [
+      "raise your hamster online",
+      "website to raise your hamster online",
+      "online tool for raise your hamster online",
+      "raise virtual hamsters online",
+      "website to raise virtual hamsters online",
+      "online tool for raise virtual hamsters online"
+    ],
+    "features": [
+      "Raise your hamster online",
+      "Decorate their room with cages, wheels, toys, and water bottles",
+      "Keep up to 10 hamsters, customize their colors and patterns, and even feed them"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "a-little-box-of-goodies",
+    "name": "A Little Box of Goodies",
+    "url": "https://alittleboxofgoodies.com/",
+    "domain": "alittleboxofgoodies.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Surprise your friends",
+    "summary": "A browser-based web utility that helps you surprise your friends.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "suprise your friends",
+      "website to suprise your friends",
+      "online tool for suprise your friends"
+    ],
+    "features": [
+      "Send it to your friends, and they can unlock surprises one by one"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "spidey-tracker",
+    "name": "Spidey Tracker",
+    "url": "https://spideytracker.com/",
+    "domain": "spideytracker.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Explore spider man around the world",
+    "summary": "A browser-based web utility that helps you explore spider man around the world.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "explore spider man around the world",
+      "website to explore spider man around the world",
+      "online tool for explore spider man around the world"
+    ],
+    "features": [
+      "It even lets you view each location with 360° street view"
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "darebee",
+    "name": "DAREBEE",
+    "url": "https://darebee.com/workouts/chopper-workout.html",
+    "domain": "darebee.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Get a complete workout plan",
+    "summary": "A browser-based web utility that helps you get a complete workout plan.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Health and Fitness"
+    ],
+    "tasks": [
+      "get a complete workout plan",
+      "website to get a complete workout plan",
+      "online tool for get a complete workout plan"
+    ],
+    "features": [
+      "Also filter by difficulty and available equipment"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "incompetech-graph-paper",
+    "name": "Incompetech Graph Paper",
+    "url": "https://incompetech.com/graphpaper",
+    "domain": "incompetech.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Generate unlimited printable worksheets",
+    "summary": "A browser-based web utility that helps you generate unlimited printable worksheets.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study",
+      "Research and Writing"
+    ],
+    "tasks": [
+      "generate unlimited printable worksheets",
+      "website to generate unlimited printable worksheets",
+      "online tool for generate unlimited printable worksheets"
+    ],
+    "features": [
+      "Just adjust the settings you want, then click download PDF",
+      "Print it right away"
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "versus",
+    "name": "Versus",
+    "url": "https://versus.com/en",
+    "domain": "versus.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Compare almost anything",
+    "summary": "A browser-based web utility that helps you compare almost anything.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "compare almost anything",
+      "website to compare almost anything",
+      "online tool for compare almost anything"
+    ],
+    "features": [
+      "Just pick two phones and it shows you a detailed spec comparison",
+      "Also compare GPUs, mice, cities, universities, and more"
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "tinywow",
+    "name": "TinyWow",
+    "url": "https://tinywow.com/",
+    "domain": "tinywow.com",
+    "type": "web_utility",
+    "isAi": true,
+    "primaryTask": "Find almost any tool",
+    "summary": "A browser-based web utility that helps you find almost any tool.",
+    "pricing": "free",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Image and Photo",
+      "Video and Audio",
+      "Research and Writing"
+    ],
+    "tasks": [
+      "find almost any tool",
+      "website to find almost any tool",
+      "online tool for find almost any tool"
+    ],
+    "features": [
+      "Use PDF tools, video tools, image tools, and converter tools"
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "tinkercad",
+    "name": "Tinkercad",
+    "url": "https://tinkercad.com/",
+    "domain": "tinkercad.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Build and practice all kinds of circuits",
+    "summary": "A browser-based interactive that helps you simulate all kinds of circuits.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Developer Resources",
+      "Design and Creative",
+      "Games and Interactive",
+      "DIY and Reference"
+    ],
+    "tasks": [
+      "simulate all kinds of circuits",
+      "website to simulate all kinds of circuits",
+      "online tool for simulate all kinds of circuits",
+      "learn 3D model and circuit design",
+      "website to learn 3D model and circuit design",
+      "online tool for learn 3D model and circuit design",
+      "build and practice all kinds of circuits",
+      "website to build and practice all kinds of circuits"
+    ],
+    "features": [
+      "Just drag and connect the components like building blocks, then click start simulation",
+      "There are tons of examples with step-by-step tutorial videos",
+      "There are also tens of thousands of community projects",
+      "Just drag components, connect them and hit simulate",
+      "It even syncs with code"
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "tailornova",
+    "name": "Tailornova",
+    "url": "https://tailornova.com/designer",
+    "domain": "tailornova.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Design your own clothing",
+    "summary": "A browser-based web utility that helps you design your own clothes.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "DIY and Reference"
+    ],
+    "tasks": [
+      "design your own clothes",
+      "website to design your own clothes",
+      "online tool for design your own clothes",
+      "design your own clothing",
+      "website to design your own clothing",
+      "online tool for design your own clothing"
+    ],
+    "features": [
+      "Pick a style, enter your body measurements, then customize the sleeves, neckline, and more",
+      "It instantly generates a ready-to-use sewing pattern",
+      "Choose a dress style, enter your body measurements, then pick your sleeves and neckline",
+      "It instantly creates the exact pattern you need",
+      "I'll choose dresses, then enter your body measurements, and pick your favorite sleeves and neckline",
+      "It instantly generates the exact pattern you need to make it yourself"
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "opinautos-manuals",
+    "name": "Opinautos Manuals",
+    "url": "https://opinautos.com/",
+    "domain": "opinautos.com",
+    "type": "reference_site",
+    "isAi": false,
+    "primaryTask": "Useful car repair guide",
+    "summary": "A browser-based reference site that helps you useful car repair guide.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "DIY and Reference"
+    ],
+    "tasks": [
+      "useful car repair guide",
+      "website to useful car repair guide",
+      "online tool for useful car repair guide"
+    ],
+    "features": [
+      "It even includes step-by-step guides and tutorials"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "brik",
+    "name": "Brik",
+    "url": "https://brik.space/ToolViewer",
+    "domain": "brik.space",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Find almost any visual effects tool",
+    "summary": "A browser-based web utility that helps you find almost any visual effects tool.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Video and Audio"
+    ],
+    "tasks": [
+      "find almost any visual effects tool",
+      "website to find almost any visual effects tool",
+      "online tool for find almost any visual effects tool"
+    ],
+    "features": [
+      "From 3D model generators to 3D scene tools, computer vision tracking and more",
+      "Every tool is worth exploring"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "motionbgs",
+    "name": "MotionBGS",
+    "url": "https://motionbgs.com/",
+    "domain": "motionbgs.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Find thousands of 4K live wallpapers",
+    "summary": "A browser-based interactive that helps you find almost any live wallpapers.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Video and Audio",
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "find almost any live wallpapers",
+      "website to find almost any live wallpapers",
+      "online tool for find almost any live wallpapers",
+      "find thousands of 4K live wallpapers",
+      "website to find thousands of 4K live wallpapers",
+      "online tool for find thousands of 4K live wallpapers"
+    ],
+    "features": [
+      "Download them instantly",
+      "Choose categories like anime, cars, games, and download them directly"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "planet",
+    "name": "Planet",
+    "url": "https://oskarstalberg.com/game/planet/",
+    "domain": "oskarstalberg.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Build and customize a virtual planet",
+    "summary": "An interactive browser experience for creating a small planet and customizing its landscape.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": false,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "build my own virtual planet",
+      "create an interactive planet",
+      "design forests and cities on a planet"
+    ],
+    "features": [
+      "Add and customize forests",
+      "Build cities",
+      "Add glaciers",
+      "Modify the planet's environment"
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "musclewiki",
+    "name": "MuscleWiki",
+    "url": "https://musclewiki.com/",
+    "domain": "musclewiki.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Instantly creates a complete workout plan for you",
+    "summary": "A browser-based web utility that helps you create workout plan for you.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Health and Fitness"
+    ],
+    "tasks": [
+      "create workout plan for you ss",
+      "website to create workout plan for you ss",
+      "online tool for create workout plan for you ss",
+      "instantly creates a complete workout plan for you",
+      "website to instantly creates a complete workout plan for you",
+      "online tool for instantly creates a complete workout plan for you"
+    ],
+    "features": [
+      "For example, if you want to train your core and choose your equipment, there we go",
+      "Instantly creates a complete workout plan for you"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "text-repeater",
+    "name": "Text Repeater",
+    "url": "https://textrepeater.com/",
+    "domain": "textrepeater.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Text repeater",
+    "summary": "A browser-based web utility that helps you text repeater.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "text repeater",
+      "website to text repeater",
+      "online tool for text repeater"
+    ],
+    "features": [
+      "No login required, easy",
+      "It will type the word for you endlessly",
+      "Copy it and send it to your friends"
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "ifixit",
+    "name": "iFixit",
+    "url": "https://ifixit.com/",
+    "domain": "ifixit.com",
+    "type": "reference_site",
+    "isAi": false,
+    "primaryTask": "Teach you how to repair almost any device",
+    "summary": "A browser-based reference site that helps you fix almost anything.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Image and Photo",
+      "DIY and Reference"
+    ],
+    "tasks": [
+      "fix almost anything",
+      "website to fix almost anything",
+      "online tool for fix almost anything",
+      "teach you how to repair almost any device",
+      "website to teach you how to repair almost any device",
+      "online tool for teach you how to repair almost any device"
+    ],
+    "features": [
+      "Just choose what you want to repair, and it gives you step-by-step guides with detailed instructions, photos, and tools",
+      "Just pick what you want to repair",
+      "It gives you step-by-step guides with clear instructions, photos, and tools",
+      "Just choose what you want to repair",
+      "It walks you through every step with clear instructions, photos, and the tools you'll need",
+      "For example, replacing a phone battery",
+      "It clearly lists step-by-step instructions and all the tools you need"
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "manualslib",
+    "name": "ManualsLib",
+    "url": "https://manualslib.com/",
+    "domain": "manualslib.com",
+    "type": "reference_site",
+    "isAi": false,
+    "primaryTask": "Find manuals for almost anything",
+    "summary": "A browser-based reference site that helps you find manuals for almost anything.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study",
+      "DIY and Reference"
+    ],
+    "tasks": [
+      "find manuals for almost anything",
+      "website to find manuals for almost anything",
+      "online tool for find manuals for almost anything"
+    ],
+    "features": [
+      "Just search for what you need",
+      "They're available in multiple languages and ready to download"
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "doodle-fonts",
+    "name": "Doodle Fonts",
+    "url": "https://doodlefonts.app/editor",
+    "domain": "doodlefonts.app",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Create your own custom font",
+    "summary": "A browser-based web utility that helps you create your own custom font.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative"
+    ],
+    "tasks": [
+      "create your own custom font",
+      "website to create your own custom font",
+      "online tool for create your own custom font"
+    ],
+    "features": [
+      "Simply draw the characters you want, then export them as a font file"
+    ]
+  },
+  {
+    "id": 19,
+    "slug": "space-type-generator",
+    "name": "Space Type Generator",
+    "url": "https://spacetypegenerator.com/",
+    "domain": "spacetypegenerator.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Find all kinds of customizable text animation effects",
+    "summary": "A browser-based web utility that helps you tons of animated text effects.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities",
+      "Design and Creative"
+    ],
+    "tasks": [
+      "tons of animated text effects",
+      "website to tons of animated text effects",
+      "online tool for tons of animated text effects",
+      "find all kinds of customizable text animation effects",
+      "website to find all kinds of customizable text animation effects",
+      "online tool for find all kinds of customizable text animation effects"
+    ],
+    "features": [
+      "Just type in any text and it instantly creates stylish animated typography",
+      "Download it right away",
+      "Adjust the parameters, change the content, and export it directly as a GIF"
+    ]
+  },
+  {
+    "id": 20,
+    "slug": "x-minus-pro",
+    "name": "X-Minus Pro",
+    "url": "https://x-minus.pro/ai",
+    "domain": "x-minus.pro",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Remove echo and background noise",
+    "summary": "A browser-based web utility that helps you remove echo and background noise.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Image and Photo",
+      "Video and Audio"
+    ],
+    "tasks": [
+      "remove echo and background noise",
+      "website to remove echo and background noise",
+      "online tool for remove echo and background noise"
+    ],
+    "features": [
+      "For example, if we choose the splitter and upload a song, it can separate out the vocals and instruments"
+    ]
+  },
+  {
+    "id": 21,
+    "slug": "lostgamer",
+    "name": "Lostgamer",
+    "url": "https://lostgamer.io/",
+    "domain": "lostgamer.io",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "GTA GeoGuessr Game",
+    "summary": "A browser-based interactive that helps you gTA GeoGuessr Game.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "gTA GeoGuessr Game",
+      "website to gTA GeoGuessr Game",
+      "online tool for gTA GeoGuessr Game"
+    ],
+    "features": [
+      "Now you can play a GTA GeoGuessr game"
+    ]
+  },
+  {
+    "id": 22,
+    "slug": "abeto-messenger",
+    "name": "Abeto Messenger",
+    "url": "https://messenger.abeto.co/",
+    "domain": "messenger.abeto.co",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Step into an open interactive world",
+    "summary": "A browser-based interactive that helps you step into an open interactive world.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Games and Interactive",
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "step into an open interactive world",
+      "website to step into an open interactive world",
+      "online tool for step into an open interactive world"
+    ],
+    "features": [
+      "Also customize your own character, no login required"
+    ]
+  },
+  {
+    "id": 23,
+    "slug": "learnkata",
+    "name": "LearnKata",
+    "url": "https://learnkata.ai/spaces/ab3",
+    "domain": "learnkata.ai",
+    "type": "reference_site",
+    "isAi": false,
+    "primaryTask": "Generate Duolingo style study plan",
+    "summary": "A browser-based reference site that helps you generate Duolingo style study plan.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study",
+      "Video and Audio"
+    ],
+    "tasks": [
+      "generate Duolingo style study plan",
+      "website to generate Duolingo style study plan",
+      "online tool for generate Duolingo style study plan"
+    ],
+    "features": [
+      "It also generates quizzes to help you stay on track"
+    ]
+  },
+  {
+    "id": 24,
+    "slug": "comnyang",
+    "name": "Comnyang",
+    "url": "https://comnyang.com/en",
+    "domain": "comnyang.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Get this cute cat",
+    "summary": "A browser-based web utility that helps you get this cute cat.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "get this cute cat",
+      "website to get this cute cat",
+      "online tool for get this cute cat"
+    ],
+    "features": [
+      "Type something and it will react",
+      "There are also many styles to choose from"
+    ]
+  },
+  {
+    "id": 25,
+    "slug": "cleanpng",
+    "name": "CleanPNG",
+    "url": "https://cleanpng.com/",
+    "domain": "cleanpng.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Find almost any png images",
+    "summary": "A browser-based web utility that helps you find almost any png images.",
+    "pricing": "free",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Image and Photo"
+    ],
+    "tasks": [
+      "find almost any png images",
+      "website to find almost any png images",
+      "online tool for find almost any png images"
+    ],
+    "features": [
+      "Each one is all high resolution and ready to download"
+    ]
+  },
+  {
+    "id": 26,
+    "slug": "seostudio",
+    "name": "SEOStudio",
+    "url": "https://seostudio.tools/",
+    "domain": "seostudio.tools",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Find almost any tools",
+    "summary": "A browser-based web utility that helps you find almost any tools.",
+    "pricing": "free",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "find almost any tools",
+      "website to find almost any tools",
+      "online tool for find almost any tools"
+    ],
+    "features": [
+      "Find almost any tools"
+    ]
+  },
+  {
+    "id": 27,
+    "slug": "dungeon-scrawl",
+    "name": "Dungeon Scrawl",
+    "url": "https://dungeonscrawl.com/",
+    "domain": "dungeonscrawl.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Create all kinds of D&D maps",
+    "summary": "A browser-based interactive that helps you create all kinds of D&D maps.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "create all kinds of D&D maps",
+      "website to create all kinds of D&D maps",
+      "online tool for create all kinds of D&D maps"
+    ],
+    "features": [
+      "Simply drag and drop doors, furniture, and more",
+      "Even export your maps in high resolution"
+    ]
+  },
+  {
+    "id": 28,
+    "slug": "make-my-drive-fun",
+    "name": "Make My Drive Fun",
+    "url": "https://makemydrivefun.com/",
+    "domain": "makemydrivefun.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Make your drive fun",
+    "summary": "A browser-based web utility that helps you make roadtrip fun.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "make roadtrip fun",
+      "website to make roadtrip fun",
+      "online tool for make roadtrip fun",
+      "make your drive fun",
+      "website to make your drive fun",
+      "online tool for make your drive fun"
+    ],
+    "features": [
+      "It maps your journey and highlights exciting stops along the way",
+      "That's the world's largest airplane",
+      "I'm going to do New York to LA",
+      "It plans your route and shows interesting stops along the way",
+      "That's the world's largest hamburger"
+    ]
+  },
+  {
+    "id": 29,
+    "slug": "typingclub",
+    "name": "TypingClub",
+    "url": "https://edclub.com/sportal/program-3/116.play",
+    "domain": "edclub.com",
+    "type": "reference_site",
+    "isAi": false,
+    "primaryTask": "Help you type faster and more accurately",
+    "summary": "A browser-based reference site that helps you help you type faster and more accurately.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "help you type faster and more accurately",
+      "website to help you type faster and more accurately",
+      "online tool for help you type faster and more accurately",
+      "training you to type",
+      "website to training you to type",
+      "online tool for training you to type"
+    ],
+    "features": [
+      "Practice for just a few minutes a day and you'll notice a big improvement in no time",
+      "Training you to type"
+    ]
+  },
+  {
+    "id": 30,
+    "slug": "nobook-chemistry-lab",
+    "name": "NOBOOK Chemistry Lab",
+    "url": "https://chemistry-en.nobook.com/chemical/fea282",
+    "domain": "chemistry-en.nobook.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Simulate almost any chemistry experiment",
+    "summary": "A browser-based interactive that helps you simulate almost any chemistry experiment.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study",
+      "Design and Creative",
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "simulate almost any chemistry experiment",
+      "website to simulate almost any chemistry experiment",
+      "online tool for simulate almost any chemistry experiment"
+    ],
+    "features": [
+      "It comes with interactive visuals and tons of virtual lab equipment"
+    ]
+  },
+  {
+    "id": 31,
+    "slug": "juddesk",
+    "name": "Juddesk",
+    "url": "https://juddesk.com/",
+    "domain": "juddesk.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Design your desk in 3D",
+    "summary": "A browser-based web utility that helps you design your desk in 3D.",
+    "pricing": "free",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative"
+    ],
+    "tasks": [
+      "design your desk in 3D",
+      "website to design your desk in 3D",
+      "online tool for design your desk in 3D"
+    ],
+    "features": [
+      "Just drag furniture onto the canvas and recolor it to match your vibe",
+      "Also download and share your design"
+    ]
+  },
+  {
+    "id": 32,
+    "slug": "wokwi",
+    "name": "Wokwi",
+    "url": "https://wokwi.com/",
+    "domain": "wokwi.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Build and practice all kinds of circuits",
+    "summary": "A browser-based interactive that helps you build and test all kinds of circuits.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Developer Resources",
+      "Games and Interactive",
+      "DIY and Reference"
+    ],
+    "tasks": [
+      "build and test all kinds of circuits",
+      "website to build and test all kinds of circuits",
+      "online tool for build and test all kinds of circuits",
+      "build and practice all kinds of circuits",
+      "website to build and practice all kinds of circuits",
+      "online tool for build and practice all kinds of circuits"
+    ],
+    "features": [
+      "Just pick a board, add components, connect everything, and hit simulate",
+      "Also explore lots of reference projects",
+      "Just add components, connect them, and hit simulate",
+      "It even syncs with code"
+    ]
+  },
+  {
+    "id": 33,
+    "slug": "ikea-kitchen-planner",
+    "name": "IKEA Kitchen Planner",
+    "url": "https://kitchen.planner.ikea.com/",
+    "domain": "kitchen.planner.ikea.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Design your home in 3D",
+    "summary": "A browser-based web utility that helps you design your home in 3D.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative"
+    ],
+    "tasks": [
+      "design your home in 3D",
+      "website to design your home in 3D",
+      "online tool for design your home in 3D"
+    ],
+    "features": [
+      "Just enter your room size, then add walls, doors, and real furniture",
+      "Instantly walk through your entire home in 3D"
+    ]
+  },
+  {
+    "id": 34,
+    "slug": "lunchbox-sessions",
+    "name": "LunchBox Sessions",
+    "url": "https://lunchboxsessions.com/materials/dozers/dozer-blade-lift-simulation",
+    "domain": "lunchboxsessions.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Simulate all kinds of machines",
+    "summary": "A browser-based interactive that helps you simulate all kinds of machines.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study",
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "simulate all kinds of machines",
+      "website to simulate all kinds of machines",
+      "online tool for simulate all kinds of machines"
+    ],
+    "features": [
+      "Learn how they work internally and adjust the settings"
+    ]
+  },
+  {
+    "id": 35,
+    "slug": "autodraw",
+    "name": "AutoDraw",
+    "url": "https://autodraw.com/",
+    "domain": "autodraw.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Draw almost anything in seconds",
+    "summary": "A browser-based web utility that helps you draw almost anything in seconds.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "draw almost anything in seconds",
+      "website to draw almost anything in seconds",
+      "online tool for draw almost anything in seconds"
+    ],
+    "features": [
+      "Let's draw a helicopter",
+      "Now you can draw almost anything in seconds"
+    ]
+  },
+  {
+    "id": 36,
+    "slug": "wolfram-alpha",
+    "name": "Wolfram|Alpha",
+    "url": "https://wolframalpha.com/",
+    "domain": "wolframalpha.com",
+    "type": "reference_site",
+    "isAi": false,
+    "primaryTask": "Solve homework problems for almost any subject",
+    "summary": "A browser-based reference site that helps you solve homework problems for almost any subject.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "solve homework problems for almost any subject",
+      "website to solve homework problems for almost any subject",
+      "online tool for solve homework problems for almost any subject"
+    ],
+    "features": [
+      "Just enter an equation and it instantly gives you the answer with full step-by-step explanations",
+      "Just type in the equation and hit enter",
+      "It shows you the answer with full step-by-step solutions"
+    ]
+  },
+  {
+    "id": 37,
+    "slug": "topoexport",
+    "name": "TopoExport",
+    "url": "https://app.topoexport.com/",
+    "domain": "app.topoexport.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Create both 2D and 3D maps of any place in the world",
+    "summary": "A browser-based web utility that helps you instantly creates a 2D map and 3D model.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "instantly creates a 2D map and 3D model",
+      "website to instantly creates a 2D map and 3D model",
+      "online tool for instantly creates a 2D map and 3D model",
+      "create both 2D and 3D maps of any place in the world",
+      "website to create both 2D and 3D maps of any place in the world",
+      "online tool for create both 2D and 3D maps of any place in the world"
+    ],
+    "features": [
+      "It instantly creates a 2D cross-section map, a flat map, and even a full 3D model",
+      "For example, let's try a 3D map of Paris",
+      "Move it around, zoom in, and even view layers like buildings, roads, and railways"
+    ]
+  },
+  {
+    "id": 38,
+    "slug": "textlab",
+    "name": "TextLab",
+    "url": "https://textlab.javii.tools/",
+    "domain": "textlab.javii.tools",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Text animation",
+    "summary": "A browser-based web utility that helps you text animation.",
+    "pricing": "free",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative"
+    ],
+    "tasks": [
+      "text animation",
+      "website to text animation",
+      "online tool for text animation"
+    ],
+    "features": [
+      "Just type your text and it creates everything for you",
+      "Download everything instantly"
+    ]
+  },
+  {
+    "id": 39,
+    "slug": "toy-theater",
+    "name": "Toy Theater",
+    "url": "https://toytheater.com/",
+    "domain": "toytheater.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Find almost any educational game for kids",
+    "summary": "A browser-based interactive that helps you find almost any educational game for kids.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study",
+      "Design and Creative",
+      "Video and Audio",
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "find almost any educational game for kids",
+      "website to find almost any educational game for kids",
+      "online tool for find almost any educational game for kids"
+    ],
+    "features": [
+      "It includes math, reading, art, music, and more"
+    ]
+  },
+  {
+    "id": 40,
+    "slug": "kiddo-worksheets",
+    "name": "Kiddo Worksheets",
+    "url": "https://kiddoworksheets.com/",
+    "domain": "kiddoworksheets.com",
+    "type": "reference_site",
+    "isAi": false,
+    "primaryTask": "Generate almost any kind of worksheet",
+    "summary": "A browser-based reference site that helps you generate almost any kind of worksheet.",
+    "pricing": "free",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study",
+      "Design and Creative"
+    ],
+    "tasks": [
+      "generate almost any kind of worksheet",
+      "website to generate almost any kind of worksheet",
+      "online tool for generate almost any kind of worksheet"
+    ],
+    "features": [
+      "Everything is beautifully designed and ready to download",
+      "Also create unlimited math questions with answers"
+    ]
+  },
+  {
+    "id": 41,
+    "slug": "coddy",
+    "name": "Coddy",
+    "url": "https://coddy.tech/",
+    "domain": "coddy.tech",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Learn coding like playing a game",
+    "summary": "A browser-based interactive that helps you learn coding like a game.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study",
+      "Developer Resources",
+      "Research and Writing",
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "learn coding like a game",
+      "website to learn coding like a game",
+      "online tool for learn coding like a game",
+      "learn coding like playing a game",
+      "website to learn coding like playing a game",
+      "online tool for learn coding like playing a game"
+    ],
+    "features": [
+      "Let's try Python",
+      "Just follow the instructions on the left and write your code on the right",
+      "Step-by-step, you'll build real programs",
+      "Let's try C++",
+      "Just follow the steps on the left and type your code on the right",
+      "Now you've built your first program",
+      "Just follow the instructions on the left and type the code on the right",
+      "You've created your first program in seconds"
+    ]
+  },
+  {
+    "id": 42,
+    "slug": "escape-road",
+    "name": "Escape Road",
+    "url": "https://escape-road.runable.site/",
+    "domain": "escape-road.runable.site",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Build almost anything",
+    "summary": "A browser-based interactive that helps you build almost anything.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study",
+      "Developer Resources",
+      "Design and Creative",
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "build almost anything",
+      "website to build almost anything",
+      "online tool for build almost anything"
+    ],
+    "features": [
+      "Just type in make a typing practice website",
+      "It instantly generates the code and a live preview",
+      "Also build 3D games, animations, and more"
+    ]
+  },
+  {
+    "id": 43,
+    "slug": "tomodachishare",
+    "name": "TomodachiShare",
+    "url": "https://tomodachishare.com/",
+    "domain": "tomodachishare.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Find almost any Mii",
+    "summary": "A browser-based interactive that helps you find almost any Mii.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "find almost any Mii",
+      "website to find almost any Mii",
+      "online tool for find almost any Mii"
+    ],
+    "features": [
+      "Find almost any Mii"
+    ]
+  },
+  {
+    "id": 44,
+    "slug": "javalab",
+    "name": "JavaLab",
+    "url": "https://javalab.org/ko/javalab_comment",
+    "domain": "javalab.org",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Simulate all kinds of experiments",
+    "summary": "A browser-based interactive that helps you simulate all kinds of experiments.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "simulate all kinds of experiments",
+      "website to simulate all kinds of experiments",
+      "online tool for simulate all kinds of experiments"
+    ],
+    "features": [
+      "Adjust the parameters and interact with them in real time",
+      "Adjust the experiment parameters and interact with it"
+    ]
+  },
+  {
+    "id": 45,
+    "slug": "it-tools",
+    "name": "IT Tools",
+    "url": "https://it-tools.tech/",
+    "domain": "it-tools.tech",
+    "type": "developer_resource",
+    "isAi": false,
+    "primaryTask": "Find almost every tool for developers",
+    "summary": "A browser-based developer resource that helps you find almost every tool for developers.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Developer Resources"
+    ],
+    "tasks": [
+      "find almost every tool for developers",
+      "website to find almost every tool for developers",
+      "online tool for find almost every tool for developers"
+    ],
+    "features": [
+      "Do almost any development task online"
+    ]
+  },
+  {
+    "id": 46,
+    "slug": "f1-exploded-view",
+    "name": "F1 Exploded View",
+    "url": "https://lab.patrickheintzmann.com/demo/demoFormula",
+    "domain": "lab.patrickheintzmann.com",
+    "type": "reference_site",
+    "isAi": false,
+    "primaryTask": "Explore every part of an F1 car",
+    "summary": "A browser-based reference site that helps you explore every part of an F1 car.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study",
+      "Design and Creative",
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "explore every part of an F1 car",
+      "website to explore every part of an F1 car",
+      "online tool for explore every part of an F1 car"
+    ],
+    "features": [
+      "Drive it and even study the aerodynamics behind it"
+    ]
+  },
+  {
+    "id": 47,
+    "slug": "the-toymaker",
+    "name": "The Toymaker",
+    "url": "https://thetoymaker.com/Toypages2/116Spinmills/116Spinmills.html",
+    "domain": "thetoymaker.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Find all kinds of cute paper toys",
+    "summary": "A browser-based web utility that helps you find all kinds of cute paper toys.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "find all kinds of cute paper toys",
+      "website to find all kinds of cute paper toys",
+      "online tool for find all kinds of cute paper toys"
+    ],
+    "features": [
+      "Just download and print them",
+      "Then cut and assemble your own toys"
+    ]
+  },
+  {
+    "id": 48,
+    "slug": "servier-medical-art",
+    "name": "Servier Medical Art",
+    "url": "https://smart.servier.com/",
+    "domain": "smart.servier.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Access almost any professional medical illustrations",
+    "summary": "A browser-based web utility that helps you access almost any professional medical illustrations.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Health and Fitness"
+    ],
+    "tasks": [
+      "access almost any professional medical illustrations",
+      "website to access almost any professional medical illustrations",
+      "online tool for access almost any professional medical illustrations"
+    ],
+    "features": [
+      "There are anatomy, cellular biology, and more",
+      "Download them instantly"
+    ]
+  },
+  {
+    "id": 49,
+    "slug": "paperme",
+    "name": "PaperMe",
+    "url": "https://paperme.pixzens.com/",
+    "domain": "paperme.pixzens.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Find almost any type of paper",
+    "summary": "A browser-based web utility that helps you find almost any type of paper.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "find almost any type of paper",
+      "website to find almost any type of paper",
+      "online tool for find almost any type of paper"
+    ],
+    "features": [
+      "Customize everything and export it for printing"
+    ]
+  },
+  {
+    "id": 50,
+    "slug": "123apps",
+    "name": "123apps",
+    "url": "https://123apps.com/",
+    "domain": "123apps.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Find almost any tools you need",
+    "summary": "A browser-based web utility that helps you find almost any tools you need.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities",
+      "Video and Audio",
+      "Research and Writing"
+    ],
+    "tasks": [
+      "find almost any tools you need",
+      "website to find almost any tools you need",
+      "online tool for find almost any tools you need",
+      "find almost any online tools",
+      "website to find almost any online tools",
+      "online tool for find almost any online tools"
+    ],
+    "features": [
+      "Find almost any tools you need",
+      "There's a video editor, text-to-speech, and all kinds of PDF converters"
+    ]
+  },
+  {
+    "id": 51,
+    "slug": "arch-of-constantine-3d-model",
+    "name": "Arch of Constantine 3D Model",
+    "url": "https://funes.world/",
+    "domain": "funes.world",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Explore famous buildings around the world in 3D",
+    "summary": "A browser-based web utility that helps you explore famous buildings around the world in 3D.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "explore famous buildings around the world in 3D",
+      "website to explore famous buildings around the world in 3D",
+      "online tool for explore famous buildings around the world in 3D"
+    ],
+    "features": [
+      "Also switch between wireframe and solid views, and even download the models"
+    ]
+  },
+  {
+    "id": 52,
+    "slug": "startmycar",
+    "name": "StartMyCar",
+    "url": "https://startmycar.com/",
+    "domain": "startmycar.com",
+    "type": "reference_site",
+    "isAi": false,
+    "primaryTask": "Get the user’s manual and useful guides for your car",
+    "summary": "A browser-based reference site that helps you find manuals for almost any car.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "DIY and Reference"
+    ],
+    "tasks": [
+      "find manuals for almost any car",
+      "website to find manuals for almost any car",
+      "online tool for find manuals for almost any car",
+      "get the user’s manual and useful guides for your car",
+      "website to get the user’s manual and useful guides for your car",
+      "online tool for get the user’s manual and useful guides for your car"
+    ],
+    "features": [
+      "It even includes step-by-step tutorials",
+      "I'm going to do Tacoma",
+      "You'll get the owner's manual and useful guides",
+      "See the interior fuse panel and what each fuse does"
+    ]
+  },
+  {
+    "id": 53,
+    "slug": "cityweft",
+    "name": "Cityweft",
+    "url": "https://app.cityweft.com/",
+    "domain": "app.cityweft.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Create 3D maps of anywhere in the world",
+    "summary": "A browser-based web utility that helps you create 3D maps of anywhere in the world.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "create 3D maps of anywhere in the world",
+      "website to create 3D maps of anywhere in the world",
+      "online tool for create 3D maps of anywhere in the world"
+    ],
+    "features": [
+      "Just select a location, choose what to show, and it generates the map instantly",
+      "Also export in multiple formats"
+    ]
+  },
+  {
+    "id": 54,
+    "slug": "zperiod",
+    "name": "Zperiod",
+    "url": "https://zperiod.app/",
+    "domain": "zperiod.app",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Interactive periodic table",
+    "summary": "A browser-based interactive that helps you interactive periodic table.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study",
+      "Design and Creative",
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "interactive periodic table",
+      "website to interactive periodic table",
+      "online tool for interactive periodic table"
+    ],
+    "features": [
+      "Just select any element to view a 3D model with full details",
+      "It also includes a virtual lab"
+    ]
+  },
+  {
+    "id": 55,
+    "slug": "svg-pattern-builder",
+    "name": "SVG Pattern Builder",
+    "url": "https://svg.designcode.io/",
+    "domain": "svg.designcode.io",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Create almost any pattern animation",
+    "summary": "A browser-based web utility that helps you create almost any pattern animation.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Image and Photo",
+      "Video and Audio"
+    ],
+    "tasks": [
+      "create almost any pattern animation",
+      "website to create almost any pattern animation",
+      "online tool for create almost any pattern animation"
+    ],
+    "features": [
+      "Customize any parameter and export it as video, SVG, or PNG"
+    ]
+  },
+  {
+    "id": 56,
+    "slug": "paper-animator",
+    "name": "Paper Animator",
+    "url": "https://app.paperanimator.com/text-match-cut",
+    "domain": "app.paperanimator.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Paper animation",
+    "summary": "A browser-based web utility that helps you paper animation.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Image and Photo",
+      "Video and Audio"
+    ],
+    "tasks": [
+      "paper animation",
+      "website to paper animation",
+      "online tool for paper animation"
+    ],
+    "features": [
+      "Just type your text and it creates everything for you",
+      "Adjust the settings, upload your own images, and download the video"
+    ]
+  },
+  {
+    "id": 57,
+    "slug": "rayon",
+    "name": "Rayon",
+    "url": "https://rayon.design/",
+    "domain": "rayon.design",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Create CAD maps of anywhere in the world",
+    "summary": "A browser-based web utility that helps you create CAD maps of anywhere in the world.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "create CAD maps of anywhere in the world",
+      "website to create CAD maps of anywhere in the world",
+      "online tool for create CAD maps of anywhere in the world"
+    ],
+    "features": [
+      "Just pick a location on the map, choose the elements you want, and hit generate",
+      "It instantly creates a detailed CAD map"
+    ]
+  },
+  {
+    "id": 58,
+    "slug": "map-it",
+    "name": "Map It",
+    "url": "https://mapitapp.cc/",
+    "domain": "mapitapp.cc",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Instantly generates a clean map poster",
+    "summary": "A browser-based web utility that helps you instantly generates a clean map poster.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "instantly generates a clean map poster",
+      "website to instantly generates a clean map poster",
+      "online tool for instantly generates a clean map poster"
+    ],
+    "features": [
+      "Customize the style and download it right away"
+    ]
+  },
+  {
+    "id": 59,
+    "slug": "map-com",
+    "name": "map.com",
+    "url": "https://map.com/",
+    "domain": "map.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Explore 3D maps from around the world",
+    "summary": "A browser-based web utility that helps you explore 3D maps from around the world.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "explore 3D maps from around the world",
+      "website to explore 3D maps from around the world",
+      "online tool for explore 3D maps from around the world"
+    ],
+    "features": [
+      "Visit famous landmarks worldwide with detailed 3D models, and even see cars moving on the roads"
+    ]
+  },
+  {
+    "id": 60,
+    "slug": "sweezy-cursors",
+    "name": "Sweezy Cursors",
+    "url": "https://sweezy-cursors.com/cursor/a-b-pastel-alphabet",
+    "domain": "sweezy-cursors.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Find almost any cursor style",
+    "summary": "A browser-based interactive that helps you find almost any cursor style.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "find almost any cursor style",
+      "website to find almost any cursor style",
+      "online tool for find almost any cursor style"
+    ],
+    "features": [
+      "There are anime, cars, cartoons, and games",
+      "Preview and download them directly"
+    ]
+  },
+  {
+    "id": 61,
+    "slug": "storytribe",
+    "name": "StoryTribe",
+    "url": "https://storytribeapp.com/",
+    "domain": "storytribeapp.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Create professional storyboards",
+    "summary": "A browser-based web utility that helps you create professional storyboards.",
+    "pricing": "free",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative"
+    ],
+    "tasks": [
+      "create professional storyboards",
+      "website to create professional storyboards",
+      "online tool for create professional storyboards"
+    ],
+    "features": [
+      "You just build it like Lego",
+      "Pick characters, objects, and scenes",
+      "It comes with tons of built-in illustrations"
+    ]
+  },
+  {
+    "id": 62,
+    "slug": "noirhaus",
+    "name": "Noirhaus",
+    "url": "https://noirhaus.runable.run/",
+    "domain": "noirhaus.runable.run",
+    "type": "developer_resource",
+    "isAi": false,
+    "primaryTask": "Create almost anything",
+    "summary": "A browser-based developer resource that helps you create almost anything.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Developer Resources",
+      "Design and Creative",
+      "Research and Writing"
+    ],
+    "tasks": [
+      "create almost anything",
+      "website to create almost anything",
+      "online tool for create almost anything"
+    ],
+    "features": [
+      "Just type in create a 3D Porsche website",
+      "It instantly generates the code and a live preview",
+      "Also build apps, presentations, and websites"
+    ]
+  },
+  {
+    "id": 63,
+    "slug": "napkin-ai",
+    "name": "Napkin AI",
+    "url": "https://napkin.ai/",
+    "domain": "napkin.ai",
+    "type": "web_utility",
+    "isAi": true,
+    "primaryTask": "Turn text into visuals",
+    "summary": "A browser-based web utility that helps you turn text into visuals.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Research and Writing"
+    ],
+    "tasks": [
+      "turn text into visuals",
+      "website to turn text into visuals",
+      "online tool for turn text into visuals"
+    ],
+    "features": [
+      "Just paste your text, click this icon, and it's done",
+      "Customize the design and content, then export it",
+      "Perfect for presentations, posts, or blogs"
+    ]
+  },
+  {
+    "id": 64,
+    "slug": "terraink",
+    "name": "Terraink",
+    "url": "https://terraink.app/",
+    "domain": "terraink.app",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Get map poster of almost any city",
+    "summary": "A browser-based web utility that helps you get map poster of almost any city.",
+    "pricing": "free",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "get map poster of almost any city",
+      "website to get map poster of almost any city",
+      "online tool for get map poster of almost any city"
+    ],
+    "features": [
+      "Customize the design and can be downloaded directly"
+    ]
+  },
+  {
+    "id": 65,
+    "slug": "city-roads",
+    "name": "City Roads",
+    "url": "https://anvaka.github.io/city-roads",
+    "domain": "anvaka.github.io",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Generate a map showing all the roads in the city",
+    "summary": "A browser-based web utility that helps you generate a map showing all the roads in the city.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Image and Photo",
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "generate a map showing all the roads in the city",
+      "website to generate a map showing all the roads in the city",
+      "online tool for generate a map showing all the roads in the city"
+    ],
+    "features": [
+      "Export it as PNG or SVG"
+    ]
+  },
+  {
+    "id": 66,
+    "slug": "freesewing",
+    "name": "FreeSewing",
+    "url": "https://freesewing.eu/editor",
+    "domain": "freesewing.eu",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Generate a perfectly fitted cutting pattern",
+    "summary": "A browser-based web utility that helps you generate a perfectly fitted cutting pattern.",
+    "pricing": "free",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Research and Writing"
+    ],
+    "tasks": [
+      "generate a perfectly fitted cutting pattern ern",
+      "website to generate a perfectly fitted cutting pattern ern",
+      "online tool for generate a perfectly fitted cutting pattern ern"
+    ],
+    "features": [
+      "Pick one you like and enter your measurements",
+      "It instantly generates a perfectly fitted cutting pattern",
+      "Also adjust the parameters and export it as a PDF"
+    ]
+  },
+  {
+    "id": 67,
+    "slug": "shademap",
+    "name": "ShadeMap",
+    "url": "https://shademap.app/",
+    "domain": "shademap.app",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Visualize shadow conditions anywhere in the world",
+    "summary": "A browser-based interactive that helps you visualize shadow conditions anywhere in the world.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "visualize shadow conditions anywhere in the world",
+      "website to visualize shadow conditions anywhere in the world",
+      "online tool for visualize shadow conditions anywhere in the world"
+    ],
+    "features": [
+      "Pick any location and scrub through the day or year to see the shadows change"
+    ]
+  },
+  {
+    "id": 68,
+    "slug": "3dlogolab",
+    "name": "3DLogoLab",
+    "url": "https://3dlogolab.io/3d-logo-generator-free",
+    "domain": "3dlogolab.io",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Turn your logo into 3D version",
+    "summary": "A browser-based web utility that helps you turn your logo into 3D version.",
+    "pricing": "free",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Business and Marketing"
+    ],
+    "tasks": [
+      "turn your logo into 3D version",
+      "website to turn your logo into 3D version",
+      "online tool for turn your logo into 3D version"
+    ],
+    "features": [
+      "Also adjust the materials, no login required"
+    ]
+  },
+  {
+    "id": 69,
+    "slug": "periodic-table",
+    "name": "Periodic Table",
+    "url": "https://ptable.com/",
+    "domain": "ptable.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Learn periodic table in an interactive way",
+    "summary": "A browser-based interactive that helps you learn periodic table in an interactive way.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study",
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "learn periodic table in an interactive way",
+      "website to learn periodic table in an interactive way",
+      "online tool for learn periodic table in an interactive way"
+    ],
+    "features": [
+      "Explore each element's model and isotopes",
+      "Also create compounds"
+    ]
+  },
+  {
+    "id": 70,
+    "slug": "emoji-combos",
+    "name": "Emoji Combos",
+    "url": "https://emojicombos.com/",
+    "domain": "emojicombos.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Find cool stickers",
+    "summary": "A browser-based web utility that helps you find cool stickers.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "find cool stickers",
+      "website to find cool stickers",
+      "online tool for find cool stickers"
+    ],
+    "features": [
+      "Copy them directly, no login required"
+    ]
+  },
+  {
+    "id": 71,
+    "slug": "electude-simulator",
+    "name": "Electude Simulator",
+    "url": "https://simulator.electude.com/simulator",
+    "domain": "simulator.electude.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Simulate car repairs",
+    "summary": "A browser-based interactive that helps you simulate car repairs.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Games and Interactive",
+      "DIY and Reference"
+    ],
+    "tasks": [
+      "simulate car repairs",
+      "website to simulate car repairs",
+      "online tool for simulate car repairs"
+    ],
+    "features": [
+      "Add various tools like a multimeter, jump starter, diagnostic system and more"
+    ]
+  },
+  {
+    "id": 72,
+    "slug": "skill-lync-engineering-calculators",
+    "name": "Skill-Lync Engineering Calculators",
+    "url": "https://resources.skill-lync.com/",
+    "domain": "resources.skill-lync.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Find all kinds of engineering calculators",
+    "summary": "A browser-based web utility that helps you find all kinds of engineering calculators.",
+    "pricing": "free",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative"
+    ],
+    "tasks": [
+      "find all kinds of engineering calculators",
+      "website to find all kinds of engineering calculators",
+      "online tool for find all kinds of engineering calculators"
+    ],
+    "features": [
+      "Each one has animations and you can tweak the parameters"
+    ]
+  },
+  {
+    "id": 73,
+    "slug": "photogradient",
+    "name": "PhotoGradient",
+    "url": "https://photogradient.com/",
+    "domain": "photogradient.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Create all kinds of gradient backgrounds",
+    "summary": "A browser-based web utility that helps you create all kinds of gradient backgrounds.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Image and Photo"
+    ],
+    "tasks": [
+      "create all kinds of gradient backgrounds",
+      "website to create all kinds of gradient backgrounds",
+      "online tool for create all kinds of gradient backgrounds"
+    ],
+    "features": [
+      "Now you can create all kinds of gradient backgrounds",
+      "Change the parameters and export a high resolution image"
+    ]
+  },
+  {
+    "id": 74,
+    "slug": "perler-beads-designer",
+    "name": "Perler Beads Designer",
+    "url": "https://perlerbeads.net/designer",
+    "domain": "perlerbeads.net",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Convert any image into a perler bead pattern",
+    "summary": "A browser-based web utility that helps you convert any image into a perler bead pattern.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Image and Photo"
+    ],
+    "tasks": [
+      "convert any image into a perler bead pattern",
+      "website to convert any image into a perler bead pattern",
+      "online tool for convert any image into a perler bead pattern"
+    ],
+    "features": [
+      "It labels the color sequence",
+      "Adjust the grid width and download it directly"
+    ]
+  },
+  {
+    "id": 75,
+    "slug": "good-housekeeping-trusted-home-advice-product-reviews-recipes",
+    "name": "Good Housekeeping: Trusted Home Advice, Product Reviews & Recipes",
+    "url": "https://goodhousekeeping.com/",
+    "domain": "goodhousekeeping.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Suggest recipes based on what ingredients you have",
+    "summary": "A browser-based web utility that helps you suggest recipes based on what ingredients you have.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "suggest recipes based on on what ingredients you have",
+      "website to suggest recipes based on on what ingredients you have",
+      "online tool for suggest recipes based on on what ingredients you have"
+    ],
+    "features": [
+      "Pick a dish you like, and it shows the full recipe"
+    ]
+  },
+  {
+    "id": 76,
+    "slug": "airconsole",
+    "name": "AirConsole",
+    "url": "https://airconsole.com/",
+    "domain": "airconsole.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Play multiple games with friends",
+    "summary": "A browser-based interactive that helps you play multiple games with friends.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "play multiple games with friends",
+      "website to play multiple games with friends",
+      "online tool for play multiple games with friends"
+    ],
+    "features": [
+      "There are multiple games to choose from",
+      "Also play with friends",
+      "Your phone becomes the controller"
+    ]
+  },
+  {
+    "id": 77,
+    "slug": "world-monitor",
+    "name": "World Monitor",
+    "url": "https://worldmonitor.app/",
+    "domain": "worldmonitor.app",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "View real time global trends",
+    "summary": "A browser-based web utility that helps you view real time global trends.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "view real time global trends",
+      "website to view real time global trends",
+      "online tool for view real time global trends"
+    ],
+    "features": [
+      "View real time global trends"
+    ]
+  },
+  {
+    "id": 78,
+    "slug": "auto-catalog-archive",
+    "name": "Auto Catalog Archive",
+    "url": "https://autocatalogarchive.com/",
+    "domain": "autocatalogarchive.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Find official brochures for almost any car",
+    "summary": "A browser-based web utility that helps you find official brochures for almost any car.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "partially_verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "find official brochures for almost any car",
+      "website to find official brochures for almost any car",
+      "online tool for find official brochures for almost any car"
+    ],
+    "features": [
+      "From Mercedes and Porsche to rare vintage classics, it's all here",
+      "Download them instantly, no login required"
+    ]
+  },
+  {
+    "id": 79,
+    "slug": "floor796",
+    "name": "Floor796",
+    "url": "https://floor796.com/",
+    "domain": "floor796.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Find all kinds of characters and secrets from different universes",
+    "summary": "A browser-based interactive that helps you features hundreds of anime, game and movie characters.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Games and Interactive",
+      "Design and Creative"
+    ],
+    "tasks": [
+      "features hundreds of anime, game and movie characters",
+      "website to features hundreds of anime, game and movie characters",
+      "online tool for features hundreds of anime, game and movie characters",
+      "find all kinds of characters and secrets from different universes",
+      "website to find all kinds of characters and secrets from different universes",
+      "online tool for find all kinds of characters and secrets from different universes"
+    ],
+    "features": [
+      "It updated every month",
+      "Website to cure boredom, part 40",
+      "There's the guy sitting in the hospital from Cyberpunk",
+      "You'll also see Spirited Away and Totoro, and Saitama watching Superman and Homelander fight",
+      "There's so much fun to explore"
+    ]
+  },
+  {
+    "id": 80,
+    "slug": "white-screen-online-bright-white-light",
+    "name": "White Screen Online · Bright White Light",
+    "url": "https://whitescreen.online/",
+    "domain": "whitescreen.online",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Take a break from school and work",
+    "summary": "A browser-based web utility that helps you take a break from school and work.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study"
+    ],
+    "tasks": [
+      "take a break from school and work",
+      "website to take a break from school and work",
+      "online tool for take a break from school and work"
+    ],
+    "features": [
+      "Now you can take a break for as long as you want"
+    ]
+  },
+  {
+    "id": 81,
+    "slug": "carcarekiosk",
+    "name": "CarCareKiosk",
+    "url": "https://carcarekiosk.com/",
+    "domain": "carcarekiosk.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Repair your car",
+    "summary": "A browser-based web utility that helps you repair your car.",
+    "pricing": "free",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "DIY and Reference"
+    ],
+    "tasks": [
+      "repair your car",
+      "website to repair your car",
+      "online tool for repair your car"
+    ],
+    "features": [
+      "Repair your car"
+    ]
+  },
+  {
+    "id": 82,
+    "slug": "pixzens",
+    "name": "Pixzens",
+    "url": "https://pixzens.com/en",
+    "domain": "pixzens.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Get unlimited printable worksheets",
+    "summary": "A browser-based web utility that helps you get unlimited printable worksheets.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study",
+      "Video and Audio"
+    ],
+    "tasks": [
+      "get unlimited printable worksheets",
+      "website to get unlimited printable worksheets",
+      "online tool for get unlimited printable worksheets"
+    ],
+    "features": [
+      "It has lined paper, music paper, and more",
+      "Customize the settings, then download and print it instantly"
+    ]
+  },
+  {
+    "id": 83,
+    "slug": "chemical-equations-online",
+    "name": "Chemical Equations online!",
+    "url": "https://chemequations.com/en",
+    "domain": "chemequations.com",
+    "type": "reference_site",
+    "isAi": false,
+    "primaryTask": "Teach you how to balance any chemical equation",
+    "summary": "A browser-based reference site that helps you teach you how to balance any chemical equation.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "DIY and Reference"
+    ],
+    "tasks": [
+      "teach you how to balance any chemical equation",
+      "website to teach you how to balance any chemical equation",
+      "online tool for teach you how to balance any chemical equation"
+    ],
+    "features": [
+      "Teach you how to balance any chemical equation"
+    ]
+  },
+  {
+    "id": 84,
+    "slug": "faces",
+    "name": "Faces",
+    "url": "https://faces.app/",
+    "domain": "faces.app",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Create almost any interactive presentation",
+    "summary": "A browser-based interactive that helps you create almost any interactive presentation.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Research and Writing",
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "create almost any interactive presentation",
+      "website to create almost any interactive presentation",
+      "online tool for create almost any interactive presentation"
+    ],
+    "features": [
+      "Each slide is beautifully designed and fully customizable"
+    ]
+  },
+  {
+    "id": 85,
+    "slug": "log-in",
+    "name": "Log In",
+    "url": "https://floorplanner.com/",
+    "domain": "floorplanner.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Design your room in 3D",
+    "summary": "A browser-based web utility that helps you design your room in 3D.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative"
+    ],
+    "tasks": [
+      "design your room in 3D",
+      "website to design your room in 3D",
+      "online tool for design your room in 3D"
+    ],
+    "features": [
+      "Start by building your room with exact dimensions, then drag in furniture, and switch to 3D view instantly"
+    ]
+  },
+  {
+    "id": 86,
+    "slug": "cymath",
+    "name": "Cymath",
+    "url": "https://cymath.com/",
+    "domain": "cymath.com",
+    "type": "reference_site",
+    "isAi": false,
+    "primaryTask": "Solve almost any math problem",
+    "summary": "A browser-based reference site that helps you solve almost any math problem.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study"
+    ],
+    "tasks": [
+      "solve almost any math problem",
+      "website to solve almost any math problem",
+      "online tool for solve almost any math problem"
+    ],
+    "features": [
+      "Just type in your question and hit solve",
+      "It shows every step"
+    ]
+  },
+  {
+    "id": 87,
+    "slug": "just-a-moment",
+    "name": "Just a moment...",
+    "url": "https://exercism.org/tracks/python",
+    "domain": "exercism.org",
+    "type": "developer_resource",
+    "isAi": false,
+    "primaryTask": "Learn 78+ programming languages",
+    "summary": "A browser-based developer resource that helps you learn 78+ programming languages.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "partially_verified",
+    "categories": [
+      "Education and Study",
+      "Developer Resources",
+      "Design and Creative"
+    ],
+    "tasks": [
+      "learn 78+ programming languages",
+      "website to learn 78+ programming languages",
+      "online tool for learn 78+ programming languages"
+    ],
+    "features": [
+      "Start from the basics and go all the way to advanced concepts"
+    ]
+  },
+  {
+    "id": 88,
+    "slug": "splitmysong",
+    "name": "Splitmysong",
+    "url": "https://splitmysong.com/",
+    "domain": "splitmysong.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Split the track into different instruments",
+    "summary": "A browser-based web utility that helps you split the track into different instruments.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Video and Audio"
+    ],
+    "tasks": [
+      "split the track into different instruments",
+      "website to split the track into different instruments",
+      "online tool for split the track into different instruments"
+    ],
+    "features": [
+      "Split the track into different instruments"
+    ]
+  },
+  {
+    "id": 89,
+    "slug": "workout-cool",
+    "name": "Workout.cool",
+    "url": "https://workout.cool/en",
+    "domain": "workout.cool",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Instantly generates a workout plan for you",
+    "summary": "A browser-based web utility that helps you instantly generates a workout plan for you.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Health and Fitness"
+    ],
+    "tasks": [
+      "instantly generates a workout plan for you",
+      "website to instantly generates a workout plan for you",
+      "online tool for instantly generates a workout plan for you"
+    ],
+    "features": [
+      "It instantly generates a complete workout plan for you"
+    ]
+  },
+  {
+    "id": 90,
+    "slug": "just-a-moment-2",
+    "name": "Just a moment...",
+    "url": "https://heroforge.com/",
+    "domain": "heroforge.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Create customizable 3D characters",
+    "summary": "A browser-based interactive that helps you create customizable 3D characters.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "partially_verified",
+    "categories": [
+      "Design and Creative"
+    ],
+    "tasks": [
+      "create customizable 3D characters",
+      "website to create customizable 3D characters",
+      "online tool for create customizable 3D characters"
+    ],
+    "features": [
+      "Create customizable 3D characters"
+    ]
+  },
+  {
+    "id": 91,
+    "slug": "form-follows-function",
+    "name": "Form Follows Function",
+    "url": "https://fff.cmiscm.com/",
+    "domain": "fff.cmiscm.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Tons of interactive web pages",
+    "summary": "A browser-based interactive that helps you tons of interactive web pages.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "tons of interactive web pages",
+      "website to tons of interactive web pages",
+      "online tool for tons of interactive web pages"
+    ],
+    "features": [
+      "Grow trees, wipe letters, and stir water with your cursor",
+      "Explore each card slowly"
+    ]
+  },
+  {
+    "id": 92,
+    "slug": "just-a-moment-3",
+    "name": "Just a moment...",
+    "url": "https://lingohut.com/",
+    "domain": "lingohut.com",
+    "type": "reference_site",
+    "isAi": false,
+    "primaryTask": "Learn almost any language",
+    "summary": "A browser-based reference site that helps you learn almost any language.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "partially_verified",
+    "categories": [
+      "Education and Study"
+    ],
+    "tasks": [
+      "learn almost any language",
+      "website to learn almost any language",
+      "online tool for learn almost any language"
+    ],
+    "features": [
+      "For example, if you want to learn Greek, just click once and it instantly gives you tons of lessons",
+      "You also get vocabulary, definitions and pronunciation for each lesson"
+    ]
+  },
+  {
+    "id": 93,
+    "slug": "shadergradient",
+    "name": "ShaderGradient",
+    "url": "https://shadergradient.co/",
+    "domain": "shadergradient.co",
+    "type": "developer_resource",
+    "isAi": false,
+    "primaryTask": "Create your own motion background",
+    "summary": "A browser-based developer resource that helps you create your own motion background.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Developer Resources",
+      "Image and Photo"
+    ],
+    "tasks": [
+      "create your own motion background",
+      "website to create your own motion background",
+      "online tool for create your own motion background"
+    ],
+    "features": [
+      "Customize the style and adjust various parameters",
+      "Copy the code directly or export it to Figma"
+    ]
+  },
+  {
+    "id": 94,
+    "slug": "chefgpt",
+    "name": "ChefGPT",
+    "url": "https://chefgpt.xyz/",
+    "domain": "chefgpt.xyz",
+    "type": "web_utility",
+    "isAi": true,
+    "primaryTask": "Generate a recipe based on what you have",
+    "summary": "A browser-based web utility that helps you generate a recipe based on what you have.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Productivity and Utilities"
+    ],
+    "tasks": [
+      "generate a recipe based on what you have",
+      "website to generate a recipe based on what you have",
+      "online tool for generate a recipe based on what you have"
+    ],
+    "features": [
+      "It will generate a recipe based on what you have"
+    ]
+  },
+  {
+    "id": 95,
+    "slug": "tasteatlas",
+    "name": "TasteAtlas",
+    "url": "https://tasteatlas.com/",
+    "domain": "tasteatlas.com",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Explore foods from all around the world",
+    "summary": "A browser-based web utility that helps you explore foods from all around the world.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "partially_verified",
+    "categories": [
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "explore foods from all around the world",
+      "website to explore foods from all around the world",
+      "online tool for explore foods from all around the world"
+    ],
+    "features": [
+      "Let's go with Italy, and it shows you the most popular local dishes",
+      "You'll also get the recipes and recommendations for local restaurants"
+    ]
+  },
+  {
+    "id": 96,
+    "slug": "paper2galgame",
+    "name": "Paper2Galgame",
+    "url": "https://paper2gal.com/",
+    "domain": "paper2gal.com",
+    "type": "interactive",
+    "isAi": false,
+    "primaryTask": "Automatically generate a game to help you learn",
+    "summary": "A browser-based interactive that helps you automatically generate a game to help you learn.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Education and Study",
+      "Games and Interactive"
+    ],
+    "tasks": [
+      "automatically generate a game to help you learn",
+      "website to automatically generate a game to help you learn",
+      "online tool for automatically generate a game to help you learn"
+    ],
+    "features": [
+      "It automatically turns your content into a game that helps you learn",
+      "Even customize the character"
+    ]
+  },
+  {
+    "id": 97,
+    "slug": "cursify",
+    "name": "Cursify",
+    "url": "https://cursify.vercel.app/components/fairydust-cursor",
+    "domain": "cursify.vercel.app",
+    "type": "developer_resource",
+    "isAi": false,
+    "primaryTask": "Find almost any customizable cursor animation",
+    "summary": "A browser-based developer resource that helps you find almost any customizable cursor animation.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Developer Resources",
+      "Design and Creative"
+    ],
+    "tasks": [
+      "find almost any customizable cursor animation",
+      "website to find almost any customizable cursor animation",
+      "online tool for find almost any customizable cursor animation"
+    ],
+    "features": [
+      "Copy the code directly",
+      "It also offers many other UI tools"
+    ]
+  },
+  {
+    "id": 98,
+    "slug": "homebyme",
+    "name": "HomeByMe",
+    "url": "https://home.by.me/",
+    "domain": "home.by.me",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Design your home in 3D",
+    "summary": "A browser-based web utility that helps you design your home in 3D.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Business and Marketing"
+    ],
+    "tasks": [
+      "design your home in 3D",
+      "website to design your home in 3D",
+      "online tool for design your home in 3D"
+    ],
+    "features": [
+      "Start by building your room with exact dimensions",
+      "Then add doors, walls, and windows",
+      "Drag and drop furniture from real brands and instantly switch to 3D view"
+    ]
+  },
+  {
+    "id": 99,
+    "slug": "babytrack",
+    "name": "BabyTrack",
+    "url": "https://artkit.cc/baby-track",
+    "domain": "artkit.cc",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Data visualization tracking effects",
+    "summary": "A browser-based web utility that helps you data visualization tracking effects.",
+    "pricing": "unknown",
+    "loginRequired": null,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Design and Creative",
+      "Video and Audio"
+    ],
+    "tasks": [
+      "ddata visualization tracking effects",
+      "website to ddata visualization tracking effects",
+      "online tool for ddata visualization tracking effects"
+    ],
+    "features": [
+      "Also adjust the speed, shape, region style, connection and more"
+    ]
+  },
+  {
+    "id": 100,
+    "slug": "medieval-fantasy-city-generator",
+    "name": "Medieval Fantasy City Generator",
+    "url": "https://watabou.github.io/city-generator",
+    "domain": "watabou.github.io",
+    "type": "web_utility",
+    "isAi": false,
+    "primaryTask": "Generate D&D map",
+    "summary": "A browser-based web utility that helps you generate D&D map.",
+    "pricing": "unknown",
+    "loginRequired": false,
+    "installationRequired": null,
+    "verificationStatus": "verified",
+    "categories": [
+      "Travel and Maps"
+    ],
+    "tasks": [
+      "generate D&D map",
+      "website to generate D&D map",
+      "online tool for generate D&D map"
+    ],
+    "features": [
+      "If you zoom into a city and click on it, you can edit the city or view its detailed map"
+    ]
+  }
+]
