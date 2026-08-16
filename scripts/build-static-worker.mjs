@@ -6,6 +6,9 @@ const assets = {
   "/index.html": ["preview/index.html", "text/html; charset=utf-8"],
   "/prompts": ["preview/prompts.html", "text/html; charset=utf-8"],
   "/prompts.html": ["preview/prompts.html", "text/html; charset=utf-8"],
+  "/guides": ["preview/guides.html", "text/html; charset=utf-8"],
+  "/guides.html": ["preview/guides.html", "text/html; charset=utf-8"],
+  "/guide.html": ["preview/guide.html", "text/html; charset=utf-8"],
   "/tool.html": ["preview/tool.html", "text/html; charset=utf-8"],
   "/submit": ["preview/submit.html", "text/html; charset=utf-8"],
   "/submit.html": ["preview/submit.html", "text/html; charset=utf-8"],
@@ -99,7 +102,7 @@ export default {async fetch(request,env){
   if(path==="/api/admin/submissions"&&request.method==="GET")return listSubmissions(request,env);
   const reviewMatch=path.match(/^\\/api\\/admin\\/submissions\\/(\\d+)$/);if(reviewMatch&&request.method==="PATCH")return reviewSubmission(request,env,Number(reviewMatch[1]));
   if(path==="/admin"){const denied=adminGuard(request,env,true);if(denied)return denied;return new Response(decode(assets["/admin.html"].body),{headers:{"content-type":"text/html; charset=utf-8","cache-control":"private, no-store"}})}
-  const asset=path.startsWith("/tools/")?assets["/tool.html"]:assets[path];
+  const asset=path.startsWith("/tools/")?assets["/tool.html"]:path.startsWith("/guides/")?assets["/guide.html"]:assets[path];
   if(!asset)return new Response("Not found",{status:404});
   return new Response(decode(asset.body),{headers:{"content-type":asset.type,"cache-control":asset.type.startsWith("text/html")?"public, max-age=300":"public, max-age=3600","x-content-type-options":"nosniff","referrer-policy":"strict-origin-when-cross-origin"}});
 }};`;

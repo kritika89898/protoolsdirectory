@@ -27,7 +27,7 @@ export default function PromptsPage() {
     <main className="prompts-page">
       <header className="site-header">
         <a className="brand" href="/" aria-label="ProToolsDirectory home"><span className="brand-mark" aria-hidden="true"><i /></span><span>ProToolsDirectory</span></a>
-        <nav aria-label="Main navigation"><a href="/">Discover</a><a href="/#categories">Categories</a><a href="/#guides">Guides</a><a className="active" href="/prompts">Prompts</a></nav>
+        <nav aria-label="Main navigation"><a href="/">Discover</a><a href="/#categories">Categories</a><a href="/guides">Guides</a><a className="active" href="/prompts">Prompts</a></nav>
         <div className="header-actions"><a className="outline-button" href="/">Find a tool</a></div>
       </header>
 

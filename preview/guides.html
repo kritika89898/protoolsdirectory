@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Practical guides — ProToolsDirectory</title>
+  <meta name="description" content="Practical quick-start guides for 100 useful tools and websites.">
+  <link rel="stylesheet" href="/styles.css">
+  <style>.preview-note{padding:8px 18px;text-align:center;background:#b7ff39;color:#071005;font:12px Arial}</style>
+</head>
+<body>
+  <div class="preview-note">Interactive local preview · 100 practical quick-start guides</div>
+  <main class="guides-page">
+    <header class="site-header">
+      <a class="brand" href="/"><span class="brand-mark"><i></i></span><span>ProToolsDirectory</span></a>
+      <nav><a href="/">Discover</a><a href="/#categories">Categories</a><a class="active" href="/guides.html">Guides</a><a href="/prompts.html">Prompts</a></nav>
+      <div class="header-actions"><a class="outline-button" href="/submit.html">Submit a tool</a></div>
+    </header>
+    <section class="guides-hero">
+      <p class="eyebrow">100 practical quick-start guides</p>
+      <h1>From useful link<br>to useful result.</h1>
+      <p>Learn a focused workflow for every resource in the directory. Each guide uses verified catalog facts and clearly marks what still needs confirmation.</p>
+      <label class="prompt-search"><span aria-hidden="true">⌕</span><span class="sr-only">Search guides</span><input id="guide-search" placeholder="What would you like to learn?"></label>
+    </section>
+    <section class="guides-library">
+      <div class="filter-bar" id="guide-filters"></div>
+      <div class="library-heading"><h2 id="guide-heading">All guides</h2><span id="guide-count">Loading…</span></div>
+      <div class="guide-grid" id="guide-grid"></div>
+    </section>
+    <section class="guide-principles">
+      <p class="eyebrow">How these guides are written</p>
+      <div><h2>Useful without guessing.</h2><p>We use confirmed tasks, features, access requirements, and official links. Unknown pricing, login, or installation details remain clearly marked for confirmation.</p></div>
+    </section>
+    <footer><a class="brand" href="/"><span class="brand-mark small"><i></i></span><span>ProToolsDirectory</span></a><p>Useful tools, chosen for real work.</p><span>© 2026 ProToolsDirectory</span></footer>
+  </main>
+  <script>
+    const categories=['All','Productivity and Utilities','Design and Creative','Education and Study','Developer Resources','Games and Interactive'];
+    const esc=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+    const guideTitle=resource=>{const task=resource.primaryTask.replace(/[.!?]+$/,'');return `How to ${task.charAt(0).toLowerCase()}${task.slice(1)} with ${resource.name}`};
+    const guideDuration=resource=>resource.type==='developer_resource'?'15–25 min':resource.type==='reference_site'?'8–15 min':'5–10 min';
+    let resources=[],active='All';
+    function renderFilters(){document.querySelector('#guide-filters').innerHTML=categories.map(category=>`<button class="${category===active?'active':''}" data-category="${esc(category)}">${esc(category)}</button>`).join('');document.querySelectorAll('[data-category]').forEach(button=>button.onclick=()=>{active=button.dataset.category;renderFilters();renderGuides()})}
+    function renderGuides(){const term=document.querySelector('#guide-search').value.trim().toLowerCase(),matches=resources.filter(resource=>(active==='All'||resource.categories.includes(active))&&(!term||[resource.name,resource.primaryTask,resource.summary,...resource.tasks,...resource.features].join(' ').toLowerCase().includes(term)));document.querySelector('#guide-heading').textContent=active==='All'?'All guides':active;document.querySelector('#guide-count').textContent=`${matches.length} guides`;document.querySelector('#guide-grid').innerHTML=matches.length?matches.map((resource,index)=>`<a class="guide-card" href="/guide.html?slug=${encodeURIComponent(resource.slug)}"><div class="guide-number">${String(index+1).padStart(2,'0')}</div><div class="guide-card-meta"><span>${esc(resource.categories[0]||'Useful website')}</span><small>${guideDuration(resource)}</small></div><h3>${esc(guideTitle(resource))}</h3><p>${esc(resource.summary)}</p><div><span>${resource.features.length||resource.tasks.length} useful checkpoints</span><b>Read guide →</b></div></a>`).join(''):'<div class="queue-empty"><strong>No guide matches that search.</strong><span>Try a broader task or another category.</span></div>'}
+    document.querySelector('#guide-search').oninput=renderGuides;
+    renderFilters();
+    fetch(['127.0.0.1','localhost'].includes(location.hostname)?'/resources.json':'/api/resources').then(response=>response.json()).then(payload=>{resources=payload.resources||payload;renderGuides()}).catch(()=>{document.querySelector('#guide-count').textContent='Unavailable';document.querySelector('#guide-grid').innerHTML='<div class="queue-empty"><strong>The guide library could not load.</strong><span>Please refresh and try again.</span></div>'});
+  </script>
+</body>
+</html>

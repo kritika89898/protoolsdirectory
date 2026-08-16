@@ -30,7 +30,7 @@ export default function SubmitPage() {
   return <main className="submit-page">
     <header className="site-header">
       <a className="brand" href="/"><span className="brand-mark" aria-hidden="true"><i /></span><span>ProToolsDirectory</span></a>
-      <nav aria-label="Main navigation"><a href="/">Discover</a><a href="/#categories">Categories</a><a href="/#guides">Guides</a><a href="/prompts">Prompts</a></nav>
+      <nav aria-label="Main navigation"><a href="/">Discover</a><a href="/#categories">Categories</a><a href="/guides">Guides</a><a href="/prompts">Prompts</a></nav>
       <div className="header-actions"><a className="outline-button" href="/">Find a tool</a></div>
     </header>
     <section className="submit-layout">

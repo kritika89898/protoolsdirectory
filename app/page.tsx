@@ -73,7 +73,7 @@ export default function Home() {
     <main>
       <header className="site-header">
         <a className="brand" href="#top" aria-label="ProToolsDirectory home"><span className="brand-mark" aria-hidden="true"><i /></span><span>ProToolsDirectory</span></a>
-        <nav aria-label="Main navigation"><a href="#discover">Discover</a><a href="#categories">Categories</a><a href="#guides">Guides</a><a href="/prompts">Prompts</a></nav>
+        <nav aria-label="Main navigation"><a href="#discover">Discover</a><a href="#categories">Categories</a><a href="/guides">Guides</a><a href="/prompts">Prompts</a></nav>
         <div className="header-actions"><a className="text-button" href="/admin">Admin sign in</a><a className="outline-button" href="/submit">Submit a tool</a></div>
       </header>
 
@@ -108,12 +108,12 @@ export default function Home() {
       </section>
 
       <section className="directory-section" id="discover">
-        <div className="section-heading"><div><p className="eyebrow">Browse real categories</p><h2>Explore the directory</h2></div><div><a href="#guides">Browse guides <span aria-hidden="true">→</span></a><a href="/prompts">Explore 50 prompts <span aria-hidden="true">→</span></a></div></div>
+        <div className="section-heading"><div><p className="eyebrow">Browse real categories</p><h2>Explore the directory</h2></div><div><a href="/guides">Browse 100 guides <span aria-hidden="true">→</span></a><a href="/prompts">Explore 50 prompts <span aria-hidden="true">→</span></a></div></div>
         <div className="category-grid" id="categories">{categories.map((category) => <button key={category.name} onClick={() => runSearch(category.name)}><span className="category-icon" aria-hidden="true">{category.icon}</span><span><strong>{category.name}</strong><small>{category.count} resources</small></span><span className="row-arrow" aria-hidden="true">→</span></button>)}</div>
       </section>
 
       <section className="knowledge-grid" aria-label="Learning resources">
-        <article id="guides"><p className="eyebrow">Practical guides</p><h2>Use every tool with confidence.</h2><p>Short walkthroughs focused on the task, the setup, and the result are the next content layer.</p><button onClick={() => runSearch("Education and Study")}>Explore learning tools →</button></article>
+        <article id="guides"><p className="eyebrow">100 practical guides</p><h2>Use every tool with confidence.</h2><p>Focused workflows built from verified tasks, features, and access requirements.</p><a className="text-link" href="/guides">Open the guide library →</a></article>
         <article id="prompts"><p className="eyebrow">50 original templates</p><h2>Start with a stronger instruction.</h2><p>Professional prompts for writing, research, coding, planning, presentations, and more.</p><a className="text-link" href="/prompts">Open the prompt library →</a></article>
       </section>
 
