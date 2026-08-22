@@ -1,0 +1,22 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "protoolsdirectory",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-08-22",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "keep_vars": true,
+  "vars": {
+    "AUTH_PROVIDER": "cloudflare_access",
+    "ADMIN_EMAILS": "kritikabhanariya101@gmail.com",
+    "ADMIN_USER_IDS": ""
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "protoolsdirectory-db",
+      "database_id": "b21bd811-b78b-409c-ae52-48de358d72a7",
+      "migrations_dir": "drizzle"
+    }
+  ]
+}

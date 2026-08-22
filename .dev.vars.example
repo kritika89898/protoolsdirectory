@@ -1,0 +1,4 @@
+# Copy this file to .dev.vars only for local Cloudflare Access testing.
+# Do not commit the real values.
+CF_ACCESS_TEAM_DOMAIN=your-team.cloudflareaccess.com
+CF_ACCESS_AUD=your-access-application-audience
