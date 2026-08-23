@@ -1,107 +1,93 @@
-# vinext-starter
+# ProToolsDirectory
 
-A clean full-stack starter running on
-[vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
-Drizzle support.
+Discover useful AI tools and websites by describing the task you want to complete.
 
-## Prerequisites
+**Live website:** [protoolsdirectory.kritika-protools-2026.workers.dev](https://protoolsdirectory.kritika-protools-2026.workers.dev/)
 
-- Node.js `>=22.13.0`
+## About the project
 
-## Quick Start
+ProToolsDirectory is a task-first directory for useful websites, including AI products, browser utilities, interactive experiences, reference sites, and developer resources. Instead of requiring visitors to know a product name, the directory helps them search for an outcome such as “remove an image background,” “build a virtual planet,” or “create a presentation.”
+
+## Current content
+
+- 100 useful tools and websites
+- 100 practical guides
+- 50 original professional prompt templates
+- 347 natural-language task phrases
+- 198 resource features
+
+## Features
+
+- Search tools and websites by task
+- Browse controlled categories
+- View detailed resource profiles, features, requirements, and verification status
+- Read practical usage guides
+- Search and copy professional prompt templates
+- Submit a new resource for review
+- Store catalog data and submissions in Cloudflare D1
+- Review pending submissions through the included administrator workflow
+
+## Technology
+
+- React and TypeScript
+- vinext and Vite
+- Cloudflare Workers
+- Cloudflare D1 with Drizzle ORM
+
+## Run locally
+
+Node.js `22.13.0` or newer is required.
 
 ```bash
 npm install
 npm run dev
-npm run build
 ```
 
-The OpenAI Sites path reads `.openai/hosting.json`. The standalone Cloudflare path uses `wrangler.jsonc` and the commands documented below.
+Create a production build with:
 
-## Included Shape
-
-- edit site code under `app/`
-- `.openai/hosting.json` declares optional Sites D1 and R2 bindings
-- `vite.config.ts` simulates declared bindings for local development
-- `db/schema.ts` starts intentionally empty
-- `examples/d1/` contains an optional D1 example surface
-- `drizzle.config.ts` supports local migration generation when needed
-
-## Workspace Auth Headers
-
-Signed-in visitors receive both `oai-authenticated-user-id` and `oai-authenticated-user-email`. Private Sites require every visitor to sign in; public Sites may also have anonymous visitors, for whom neither header is present.
-
-The user ID is stable for the same user on the same Site and different across Sites. Email and name are intended for display or contact purposes.
-
-SIWC-authenticated workspace sites may also receive
-`oai-authenticated-user-full-name` when the user's SIWC profile has a non-empty
-`name` claim. The full-name value is percent-encoded UTF-8 and is accompanied by
-`oai-authenticated-user-full-name-encoding: percent-encoded-utf-8`.
-
-Treat the full name as optional and fall back to email when it is absent:
-
-```tsx
-import { headers } from "next/headers";
-
-export default async function Home() {
-  const requestHeaders = await headers();
-  const userId = requestHeaders.get("oai-authenticated-user-id");
-  const email = requestHeaders.get("oai-authenticated-user-email");
-  const encodedFullName = requestHeaders.get("oai-authenticated-user-full-name");
-  const fullName =
-    encodedFullName &&
-    requestHeaders.get("oai-authenticated-user-full-name-encoding") ===
-      "percent-encoded-utf-8"
-      ? decodeURIComponent(encodedFullName)
-      : null;
-
-  const displayName = fullName ?? email;
-  // ...
-}
+```bash
+npm run build:cloudflare
 ```
 
-## Optional Dispatch-Owned ChatGPT Sign-In
+## Cloudflare deployment
 
-Import the ready-to-use helpers from `app/chatgpt-auth.ts` when the site needs
-optional or required ChatGPT sign-in:
+The Worker and D1 binding are configured in `wrangler.jsonc`.
 
-- Use `getChatGPTUser()` for optional signed-in UI.
-- Use `requireChatGPTUser(returnTo)` for server-rendered pages that should send
-  anonymous visitors through Sign in with ChatGPT.
-- Use `chatGPTSignInPath(returnTo)` and `chatGPTSignOutPath(returnTo)` for
-  browser links or actions.
-- Pass a same-origin relative `returnTo` path for the destination after sign-in
-  or sign-out. The helper validates and safely encodes it.
-- Mark protected pages with `export const dynamic = "force-dynamic"` because
-  they depend on per-request identity headers.
+For the first deployment, authenticate with Cloudflare, apply the database migrations, and deploy:
 
-Dispatch owns `/signin-with-chatgpt`, `/signout-with-chatgpt`, `/callback`, the
-OAuth cookies, and identity header injection. Do not implement app routes for
-those reserved paths. Routes that do not import and call the helper remain
-anonymous-compatible.
+```bash
+npx wrangler login
+npm run db:migrate:cloudflare
+npm run build:cloudflare
+npx wrangler deploy
+```
 
-SIWC establishes identity only; it does not prove workspace membership. Use the
-Sites hosting platform's access policy controls for workspace-wide restrictions,
-or enforce explicit server-side membership or allowlist checks.
+Cloudflare can also deploy automatically from the connected GitHub repository. Use:
 
-Use SIWC for account pages, user-specific dashboards, saved records, and write
-actions tied to the current ChatGPT user. Leave public content anonymous.
+- Build command: `npm run build:cloudflare`
+- Deploy command: `npx wrangler deploy`
+- Production branch: `main`
 
-## Useful Commands
+See [CLOUDFLARE_DEPLOYMENT.md](./CLOUDFLARE_DEPLOYMENT.md) for database, administrator authentication, validation, and custom-domain guidance.
 
-- `npm run dev`: start local development
-- `npm run build`: verify the vinext build output
-- `npm test`: build the starter and verify its rendered loading skeleton
-- `npm run db:generate`: generate Drizzle migrations after schema changes
-- `npm run build:cloudflare`: build the standalone self-hosted Worker
-- `npm run db:migrate:cloudflare`: apply D1 migrations to the configured Cloudflare database
-- `npm run deploy:cloudflare`: build, migrate, and deploy the standalone Worker
+## Useful commands
 
-## Self-hosting
+```bash
+npm run dev                    # Start local development
+npm run build:cloudflare       # Build the standalone Worker
+npm run db:migrate:cloudflare  # Apply D1 migrations
+npm test                       # Build and run automated tests
+npm run lint                   # Run code-quality checks
+```
 
-See [CLOUDFLARE_DEPLOYMENT.md](./CLOUDFLARE_DEPLOYMENT.md) for the prepared D1 binding, Cloudflare Access administrator setup, initial deployment, validation, and custom-domain steps.
+## Data principles
 
-## Learn More
+- Store original summaries instead of republishing source transcripts
+- Preserve claims such as “no login required” only when stated or independently verified
+- Never infer that a website is free merely because it does not require login
+- Deduplicate resources by their canonical website identity
+- Keep uncertain information clearly marked for review
 
-- [vinext Documentation](https://github.com/cloudflare/vinext)
-- [Drizzle D1 Guide](https://orm.drizzle.team/docs/get-started/d1-new)
+## Status
+
+The public directory and D1-backed resource API are live. Administrator authentication must be configured separately before using the private review dashboard on a self-hosted deployment.
