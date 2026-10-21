@@ -6,7 +6,7 @@
 
 ## Demo
 
-[![ProToolsDirectory demo video](https://img.youtube.com/vi/<YOUTUBE_VIDEO_ID>/maxresdefault.jpg)]((https://youtu.be/AFR-ekVCo_w))
+[![ProToolsDirectory demo video](https://img.youtube.com/vi/AFR-ekVCo_w/maxresdefault.jpg)](https://youtu.be/AFR-ekVCo_w)
 
 *Click to watch the walkthrough.*
 
