@@ -1,91 +1,90 @@
 # ProToolsDirectory
 
-Discover useful AI tools and websites by describing the task you want to complete.
+**Describe a task, get the right tool.** ProToolsDirectory is a searchable directory of 100 verified, browser-based tools and useful websites, with a quick-start guide for every tool, a library of 50 prompt templates, and a community submission flow backed by an admin review queue.
 
-**Live website:** [protoolsdirectory.kritika-protools-2026.workers.dev](https://protoolsdirectory.kritika-protools-2026.workers.dev/)
+**[Live site](https://protoolsdirectory.kritika-protools-2026.workers.dev/)**
 
-## About the project
+## Demo
 
-ProToolsDirectory is a task-first directory for useful websites, including AI products, browser utilities, interactive experiences, reference sites, and developer resources. Instead of requiring visitors to know a product name, the directory helps them search for an outcome such as “remove an image background,” “build a virtual planet,” or “create a presentation.”
+[![ProToolsDirectory demo video](https://img.youtube.com/vi/<YOUTUBE_VIDEO_ID>/maxresdefault.jpg)]((https://youtu.be/AFR-ekVCo_w))
 
-## Current content
-
-- 100 useful tools and websites
-- 100 practical guides
-- 50 original professional prompt templates
-- 347 natural-language task phrases
-- 198 resource features
+*Click to watch the walkthrough.*
 
 ## Features
 
-- Search tools and websites by task
-- Browse controlled categories
-- View detailed resource profiles, features, requirements, and verification status
-- Read practical usage guides
-- Search and copy professional prompt templates
-- Submit a new resource for review
-- Store catalog data and submissions in Cloudflare D1
-- Review pending submissions through the included administrator workflow
+- **Task-based search.** Type what you want to do ("plan a trip", "create an image") and get ranked matches from a catalog of 100 resources. Matches are scored across names, primary tasks, summaries, categories, search phrases and feature notes, with name matches weighted highest.
+- **12 categories.** Business and Marketing, Design and Creative, Developer Resources, DIY and Reference, Education and Study, Games and Interactive, Health and Fitness, Image and Photo, Productivity and Utilities, Research and Writing, Travel and Maps, Video and Audio.
+- **Tool profiles.** Each tool has its own page with its type (AI, Interactive, Developer, Reference or Website), pricing, whether login or installation is required, features, and a verification badge (`verified` or `partially_verified`).
+- **100 quick-start guides.** One guide per tool, built from confirmed catalog facts. Details that are not confirmed are marked as such instead of guessed.
+- **50 prompt templates.** Searchable and filterable by category, built on a context, task, constraints, output pattern.
+- **Community submissions.** Anyone can suggest a tool. Submissions enter a `pending` queue, and nothing is published until an admin approves it.
+- **Admin review queue.** Allowlisted administrators can edit, approve or reject submissions. Approval creates the catalog entry and records who reviewed it and when.
 
-## Technology
+## Architecture
 
-- React and TypeScript
-- vinext and Vite
-- Cloudflare Workers
-- Cloudflare D1 with Drizzle ORM
-
-## Run locally
-
-Node.js `22.13.0` or newer is required.
-
-```bash
-npm install
-npm run dev
+```text
+Browser (static HTML, CSS and vanilla JS, no framework)
+        │  GET /api/resources   POST /api/submissions
+        ▼
+Single fetch-handler server ──► SQLite-compatible database (binding `DB`)
+   ├─ serves the static pages and data files
+   ├─ public JSON API
+   └─ admin API and /admin page, behind an authenticated-user allowlist
 ```
 
-Create a production build with:
+The frontend is dependency-free. On `localhost` it reads the bundled `resources.json` instead of calling the API, so the UI can be previewed with any static file server. Submissions and the admin queue need the database.
 
-```bash
-npm run build:cloudflare
-```
+## Data model
 
-## Cloudflare deployment
+| Table | Purpose |
+| --- | --- |
+| `resources` | Slug, name, official URL, canonical domain, type, AI flag, primary task, summary, pricing, login and install requirements, verification status, published flag |
+| `tasks` | Search phrases per resource, ordered |
+| `features` | Feature notes per resource, ordered |
+| `categories` and `resource_categories` | 12 categories, linked many-to-many to resources |
+| `submissions` | Name, URL, submitter details, relationship, task, notes, `status` (`pending`, `approved`, `rejected`), `reviewed_at`, `reviewed_by_email` |
 
-The Worker and D1 binding are configured in `wrangler.jsonc`.
+Migrations live in `.openai/drizzle/`:
 
-For the first deployment, authenticate with Cloudflare, apply the database migrations, and deploy:
+1. `0000_catalog_and_submissions.sql` creates the schema and seeds the 100 resources, 12 categories, tasks, features and category links.
+2. `0001_submission_review_audit.sql` adds the `reviewed_by_email` audit column.
 
-```bash
-npx wrangler login
-npm run db:migrate:cloudflare
-npm run build:cloudflare
-npx wrangler deploy
-```
+## API
 
-Cloudflare can also deploy automatically from the connected GitHub repository. Use:
+| Method | Endpoint | Access | Description |
+| --- | --- | --- | --- |
+| `GET` | `/api/resources` | Public | Published catalog with tasks, features and categories (cached for 60 seconds) |
+| `POST` | `/api/submissions` | Public | Create a submission in `pending` status |
+| `GET` | `/api/admin/submissions?status=` | Admin | List submissions by `pending`, `approved`, `rejected` or `all` (latest 100) |
+| `PATCH` | `/api/admin/submissions/:id` | Admin | `update`, `approve` or `reject` a submission |
+| `GET` | `/admin` | Admin | Review queue page |
 
-- Build command: `npm run build:cloudflare`
-- Deploy command: `npx wrangler deploy`
-- Production branch: `main`
+## Submission and review workflow
 
-See [CLOUDFLARE_DEPLOYMENT.md](./CLOUDFLARE_DEPLOYMENT.md) for database, administrator authentication, validation, and custom-domain guidance.
+1. A visitor submits a tool name, official URL, primary task, their name and email, and their relationship to the tool.
+2. The server validates the input: required fields, length limits, email format, and an `http` or `https` URL. A hidden honeypot field silently drops bot submissions. A URL that is already pending returns `409`.
+3. An admin reviews the entry and can correct its name, URL, task or notes first.
+4. **Approve** inserts the resource, its search phrase and its category in one atomic batch. It generates a unique slug, defaults the verification status to `partially_verified`, rejects URLs already in the directory, and stores the reviewer's email and timestamp. **Reject** records the same audit details.
 
-## Useful commands
+## Admin access
 
-```bash
-npm run dev                    # Start local development
-npm run build:cloudflare       # Build the standalone Worker
-npm run db:migrate:cloudflare  # Apply D1 migrations
-npm test                       # Build and run automated tests
-npm run lint                   # Run code-quality checks
-```
+Admin routes read the authenticated-user headers supplied by the hosting platform and check them against an allowlist. An unauthenticated request to `/admin` is redirected to sign-in, an authenticated user who is not on the allowlist gets `403`, and admin API calls return `401`.
 
-## Data principles
+| Variable | Purpose |
+| --- | --- |
+| `ADMIN_EMAILS` | Comma-separated administrator emails |
+| `ADMIN_USER_IDS` | Comma-separated administrator user IDs |
 
-- Store original summaries instead of republishing source transcripts
-- Preserve claims such as “no login required” only when stated or independently verified
-- Never infer that a website is free merely because it does not require login
-- Deduplicate resources by their canonical website identity
+## Tech stack
+
+Vanilla JavaScript, HTML and CSS · a single fetch-handler server · SQLite-compatible database accessed through a `DB` binding · SQL migrations managed with Drizzle.
+
+## Deployment notes
+
+- Bind a database as `DB` and apply the migrations in `.openai/drizzle/` in order.
+- Set `ADMIN_EMAILS` or `ADMIN_USER_IDS` to enable the admin queue.
+- The server serves the static pages, `resources.json`, `prompts.json` and the social preview image itself, with `nosniff` and a strict referrer policy on responses.
+
 - Keep uncertain information clearly marked for review
 
 ## Status
